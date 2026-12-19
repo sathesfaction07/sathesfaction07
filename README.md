@@ -6,11 +6,13 @@ Many AI projects look finished when the demo goes well. Then they meet the compa
 systems, its own rules, and the question of who is allowed to see what. My projects are about that
 stage: finding what would go wrong, fixing it, and measuring whether the fix worked.
 
-There are two groups below:
+There are three parts below:
 
 1. **[Six customer engagements](#six-customer-engagements)**: larger projects, each built around
    one company's problem.
-2. **[Smaller projects](#smaller-projects)**: each answers one everyday business question.
+2. **[A tool for this kind of work](#a-tool-for-this-kind-of-work)**: a kit that gives the next
+   engagement a head start.
+3. **[Smaller projects](#smaller-projects)**: each answers one everyday business question.
 
 ## What is a forward deployed engineer?
 
@@ -166,6 +168,27 @@ made up. Nothing here has run inside a real company yet.
   written definitions got it to 39, so agreeing what words mean was most of the gain.
 
 [See the project](https://github.com/sathesfaction07/tally)
+
+## A tool for this kind of work
+
+### Blueprint
+
+**A head start for the next AI assistant**
+
+- **The problem.** Many companies want an AI assistant that can look things up and make changes for
+  their staff or customers. Each one gets built from nothing, and the safety checks are easy to
+  forget.
+- **Why it matters.** A missing check can let one customer see or change another's records.
+- **Who it's for.** Not the business itself, but the FDEs who build these assistants. It saves the
+  repeated work, so their time goes on what is different about each customer.
+- **What I built.** You describe in one file what the assistant may do, and for whom. The kit builds
+  the assistant, its safety checks, and the tests that try to break them.
+- **The result.** I tried it on two made-up businesses it wasn't designed for, a courier and a housing
+  association. It fell short in nine ways, and in one of them a tenant could cancel another tenant's
+  repair. All nine are fixed. In the latest tests with a real AI, all 60 conversations for those two
+  businesses passed, though reading them by hand still found one wrong statement.
+
+[See the project](https://github.com/sathesfaction07/blueprint)
 
 ## Smaller projects
 
