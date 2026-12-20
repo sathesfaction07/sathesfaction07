@@ -184,9 +184,9 @@ made up. Nothing here has run inside a real company yet.
 - **What I built.** You describe in one file what the assistant may do, and for whom. The kit builds
   the assistant, its safety checks, and the tests that try to break them.
 - **The result.** I tried it on two made-up businesses it wasn't designed for, a courier and a housing
-  association. It fell short in nine ways, and in one of them a tenant could cancel another tenant's
-  repair. All nine are fixed. In the latest tests with a real AI, all 60 conversations for those two
-  businesses passed, though reading them by hand still found one wrong statement.
+  association. It fell short in ten ways, and in one of them a tenant could cancel another tenant's
+  repair. All ten are fixed. In the latest tests with a real AI, all 66 conversations for those two
+  businesses passed, and I found no wrong statement when I read them.
 
 [See the project](https://github.com/sathesfaction07/blueprint)
 
