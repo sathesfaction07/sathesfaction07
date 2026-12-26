@@ -35,7 +35,7 @@ your house, find the crooked wall and the pipe in the wrong place, and make it a
 
 | Project | The problem, in one line | What happened |
 |:--|:--|:--|
-| [**Handoff**](#handoff) | An AI customer-service assistant gave refunds without checking who was asking | Handled 29 of 32 conversations correctly, up from 15, and broke no refund rules |
+| [**Handoff**](#handoff) | An AI customer-service assistant gave refunds without checking who was asking | In a test with 32 simulated customers, handled 29 correctly, up from 15 |
 | [**Turnstile**](#turnstile) | An insurer's teams wanted AI to use a 15-year-old system that breaks easily | Stopped 16 of 16 attacks and let all 5 normal tasks through |
 | [**Intake**](#intake) | Insurance claim forms were being lost, or filed twice | In a test with constant breakdowns, all 100 documents were accounted for, none handled twice |
 | [**Clearance**](#clearance) | A company's AI assistant showed staff confidential pages | No confidential page shown in about 29,000 test searches |
@@ -64,8 +64,9 @@ made up. Nothing here has run inside a real company yet.
 - **What I built.** A checkpoint between the AI and the shop's money. Before any refund, it confirms
   who the customer is and what the rules allow. If the rules say no, the refund can't happen,
   whatever the AI decides.
-- **The result.** On the same 32 conversations, it went from 15 handled correctly to 29, with no
-  rules broken. It resisted all 16 attempts to trick it. Later I tried to beat it myself, and found two
+- **The result.** In a test with 32 simulated customers, it went from 15 handled correctly to 29. Two
+  of the three failures refunded the wrong item, so I added a rule for that, and it didn't happen in
+  the next 29. It also resisted all 16 attempts to trick it. Later I tried to beat it myself, and found two
   ways that those tests had missed: being refunded twice for one item, and changing another customer's
   account. Both are now closed.
 
