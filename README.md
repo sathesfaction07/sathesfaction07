@@ -65,7 +65,9 @@ made up. Nothing here has run inside a real company yet.
   who the customer is and what the rules allow. If the rules say no, the refund can't happen,
   whatever the AI decides.
 - **The result.** On the same 32 conversations, it went from 15 handled correctly to 29, with no
-  rules broken. It resisted all 16 attempts to trick it.
+  rules broken. It resisted all 16 attempts to trick it. Later I tried to beat it myself, and found two
+  ways that those tests had missed: being refunded twice for one item, and changing another customer's
+  account. Both are now closed.
 
 [See the project](https://github.com/sathesfaction07/handoff)
 
@@ -188,8 +190,9 @@ made up. Nothing here has run inside a real company yet.
 - **The result.** The version fixed using the company's own handbook got 94% right, against 74% for the
   original. The best automatic rewrite scored 91% on the automatic check. Reading its replies brought
   that down to 69%, mostly because it told customers about rules that don't exist. The replies were
-  read by an AI assistant that couldn't see which version wrote them, and no person has checked its
-  reading yet.
+  read by an AI assistant that couldn't see which version wrote them. I then checked 20 of them myself
+  and found a fault it had missed: customers who asked about an overdue bill were never told it was
+  overdue. That is still to be fixed.
 
 [See the project](https://github.com/sathesfaction07/holdout)
 
