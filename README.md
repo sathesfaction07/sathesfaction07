@@ -70,7 +70,7 @@ made up. Nothing here has run inside a real company yet.
   ways that those tests had missed: being refunded twice for one item, and changing another customer's
   account. Both are now closed.
 
-**[Try to break it yourself](https://handoff-demo-nsw6.onrender.com)** (the page can take a minute to wake up) ·
+**[Try to break it yourself](https://handoff-demo-29w3.onrender.com)** (the page can take a minute to wake up) ·
 [See the project](https://github.com/sathesfaction07/handoff)
 
 ### Turnstile
