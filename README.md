@@ -8,7 +8,7 @@ stage: finding what would go wrong, fixing it, and measuring whether the fix wor
 
 There are three parts below:
 
-1. **[Six customer engagements](#six-customer-engagements)**: larger projects, each built around
+1. **[Seven customer engagements](#seven-customer-engagements)**: larger projects, each built around
    one company's problem.
 2. **[A tool for this kind of work](#a-tool-for-this-kind-of-work)**: a kit that gives the next
    engagement a head start.
@@ -31,7 +31,7 @@ your house, find the crooked wall and the pipe in the wrong place, and make it a
 | The cause is inside the company | An old system nobody can change, or rules about who may see what. Someone has to go in and find it |
 | A mistake is expensive | Money, private data or customers are at stake, so "it seems to work" is not enough |
 
-## Six customer engagements
+## Seven customer engagements
 
 | Project | The problem, in one line | What happened |
 |:--|:--|:--|
@@ -41,6 +41,7 @@ your house, find the crooked wall and the pipe in the wrong place, and make it a
 | [**Clearance**](#clearance) | A company's AI assistant showed staff confidential pages | No confidential page shown in about 29,000 test searches |
 | [**Upshift**](#upshift) | Old software needs updating and nobody has the time | 11 of 22 real programs updated: 10 by the AI, 1 by a standard tool |
 | [**Tally**](#tally) | Managers ask for the same number and get different answers | Answered 45 of 46 questions correctly, against 8 for an AI left to work it out alone |
+| [**Holdout**](#holdout) | Staff keep rewording an AI assistant's instructions, and nobody knows if it got better | One of three new versions was good enough to use. The best automatic one scored 91%, but made up rules |
 
 **What is real and what is not.** The customers are invented, based on common situations. I played
 both sides: I set up the customer's problem and then solved it. The software is real, and so are the
@@ -139,7 +140,7 @@ made up. Nothing here has run inside a real company yet.
   free to do it.
 - **Why it matters.** Old parts stop getting security fixes, and the longer the update waits, the
   harder it gets.
-- **Why it needs an FDE.** This is the closest of the six to ordinary engineering work. The FDE part is
+- **Why it needs an FDE.** This is the closest of the seven to ordinary engineering work. The FDE part is
   working out, for one company's programs, which can be updated safely by an AI, which need a person,
   and how anyone would know the difference.
 - **What I built.** An AI that makes the change, with a strict referee. An update only counts if
@@ -168,6 +169,29 @@ made up. Nothing here has run inside a real company yet.
   written definitions got it to 39, so agreeing what words mean was most of the gain.
 
 [See the project](https://github.com/sathesfaction07/tally)
+
+### Holdout
+
+**Is the new version really better?**
+
+- **The problem.** A power company has an AI assistant that answers questions about bills. It gets some
+  wrong, so staff keep rewording its instructions. Each change fixes one question and may quietly
+  break another.
+- **Why it matters.** Some mistakes are serious. A customer who relies on powered medical equipment
+  must be passed to a person, every time.
+- **Why it needs an FDE.** Tools can now rewrite an assistant's instructions automatically. But a tool
+  can't know what counts as a right answer for this company, or which mistakes are unacceptable.
+  Someone has to work that out with its staff.
+- **What I built.** A test nobody can prepare for. Some conversations are kept back from everyone who
+  makes changes. A new version is used only if it does better on those, by more than luck, and breaks
+  no safety rule.
+- **The result.** The version fixed using the company's own handbook got 94% right, against 74% for the
+  original. The best automatic rewrite scored 91% on the automatic check. Reading its replies brought
+  that down to 69%, mostly because it told customers about rules that don't exist. The replies were
+  read by an AI assistant that couldn't see which version wrote them, and no person has checked its
+  reading yet.
+
+[See the project](https://github.com/sathesfaction07/holdout)
 
 ## A tool for this kind of work
 
