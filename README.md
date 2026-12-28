@@ -1,9 +1,32 @@
 # Hi, I'm Sanket Sathe
 
-### Anyone can show you a demo. I build what comes after.
+### I work on problems that look solved, and aren't.
 
-This shop's AI did well in its demo. Then it met a customer who couldn't prove who they were.
-Here is what it did, and what the same AI did after I'd worked on it.
+The report says "on time". The screen says "saved". The project was signed off. And still a customer is waiting, a note is
+missing, or someone is quietly doing the job by hand. Between looking right and being right is where a business loses money
+and people lose trust.
+
+This page shows the problems, how I solve them, and how I know it works. I'm looking for my next role: [find me on LinkedIn](https://www.linkedin.com/in/sanket-sathe/).
+
+## The problems
+
+They rarely start in the technology. A team asks for one thing and needs another. A design is picked because it's popular.
+A small error gives no warning. Nobody watches once the launch is over. Then a screen says something comforting.
+These six all came up in my own tests:
+
+| The screen said | What had really happened |
+|:--|:--|
+| **"On time"** | The customer had waited 68 hours, from Friday evening to Monday afternoon. Only working hours were counted. [Afterhours](https://github.com/sathesfaction07/afterhours) |
+| **"Saved"** | 17 of 24 notes were gone. Eight simulated staff had been typing at the same time. [Docket](https://github.com/sathesfaction07/docket) |
+| **"Score: 91%"** | The AI had been inventing company rules. Once every reply was read, the true score was 69%. [Holdout](https://github.com/sathesfaction07/holdout) |
+| **"Compliant"** | No rule covered that date, so nothing had been checked at all. [AsOf](https://github.com/sathesfaction07/asof) |
+| **"Complaints are up"** | Or down. The same complaints showed both, depending on whether two names for one problem were counted together. [Mirage](https://github.com/sathesfaction07/mirage) |
+| **"All quiet"** | The problem was still there. The alarm had got used to it, and stayed silent for 21 periods in a row. [Plimsoll](https://github.com/sathesfaction07/plimsoll) |
+
+## One problem, up close
+
+Here is a seventh, in full. A shop's new assistant did well in its demo. Then it met a customer who couldn't prove who they
+were. First you see what it did, then what the same assistant did after I'd worked on it.
 
 <p>
   <a href="https://handoff-demo-29w3.onrender.com">
@@ -19,19 +42,17 @@ Here is what it did, and what the same AI did after I'd worked on it.
 That's a real recording, shortened. The shop is invented; the AI isn't.
 **[Think you could talk it round? Try it yourself](https://handoff-demo-29w3.onrender.com)** (it can take a minute to wake up).
 
-## What comes after
+What happened between those two conversations is the work I do.
 
-**The problems I care about** look solved, and aren't. The demo worked, the report says "on time", the alarm is quiet. Between
-looking right and being right is where a business loses money, or its customers' trust.
+## How I solve them
 
-**How I go about them** starts with people, not technology: what they need, and what the old systems really do. I decide what
-"good" means before I test, try to break what I've built, and choose the simple answer when it wins.
+I start with the people and what they're really trying to get done. I agree what "good" means before I build, try more than
+one way, and do my best to break my own work. If the simple answer wins, I use the simple answer.
 
-**What should be different afterwards** is somebody's day. Less dull work, fewer nasty surprises, people still making the
-decisions that matter, and a real answer when someone asks, "How do you know it works?"
+That comes down to eight steps. Not every problem needs all of them, and only some need AI.
 
 <p>
-  <a href="#how-i-work">
+  <a href="#how-i-solve-them">
     <picture>
       <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-narrow.svg">
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-narrow.svg">
@@ -41,56 +62,7 @@ decisions that matter, and a real answer when someone asks, "How do you know it 
   </a>
 </p>
 
-I've done this for refunds, insurance claims, product safety, company reports and staff questions, in 43 projects. I'm looking
-for my next role: [find me on LinkedIn](https://www.linkedin.com/in/sanket-sathe/).
-
-## Did it work?
-
-<p>
-  <a href="#did-it-work">
-    <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-dark-narrow.svg">
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-light-narrow.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-dark-wide.svg">
-      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-light-wide.svg" width="860" alt="Before and after. Shop refunds and returns, Handoff: 15 of 32 right, then 29 of 32. Questions about company sales, Tally: 8 of 46, then 45 of 46. Power company bill questions, Holdout: 74%, then 94%. Old programs brought up to date, Upshift: 1 of 22, then 11 of 22.">
-    </picture>
-  </a>
-</p>
-
-How each one was done: [Handoff](https://github.com/sathesfaction07/handoff) · [Tally](https://github.com/sathesfaction07/tally) · [Holdout](https://github.com/sathesfaction07/holdout) · [Upshift](https://github.com/sathesfaction07/upshift)
-
-And four where one mistake is too many:
-
-<table>
-<tr>
-<td width="50%" valign="top"><h3>0 confidential pages</h3>shown in any test search, by an assistant that answers staff questions. The first one had revealed a legal settlement. <a href="https://github.com/sathesfaction07/clearance"><b>Clearance</b></a></td>
-<td width="50%" valign="top"><h3>16 of 16 attacks stopped</h3>when AI was let into a 15-year-old insurance system. All 5 normal tasks still worked. <a href="https://github.com/sathesfaction07/turnstile"><b>Turnstile</b></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>100 of 100 claim forms</h3>accounted for, while the test kept crashing the system. None lost, none handled twice. <a href="https://github.com/sathesfaction07/intake"><b>Intake</b></a></td>
-<td width="50%" valign="top"><h3>10 gaps, all closed</h3>I tried my own safety kit on two businesses it wasn't made for. In one, a tenant could cancel a neighbour's repair. <a href="https://github.com/sathesfaction07/blueprint"><b>Blueprint</b></a></td>
-</tr>
-</table>
-
-<sub>These are test results. The software is real, the companies are invented, and the data is public or made up. No real company
-has used these versions yet. Handoff's figure is from its second release; I later found and closed two holes that test had missed.</sub>
-
-## Six mistakes that looked fine
-
-The dangerous ones don't look like mistakes. These all came up in my own tests.
-
-| The screen said | What had really happened |
-|:--|:--|
-| **"On time"** | The customer had waited 68 hours, from Friday evening to Monday afternoon. Only working hours were counted. [Afterhours](https://github.com/sathesfaction07/afterhours) |
-| **"Saved"** | 17 of 24 notes were gone. Eight simulated staff had been typing at the same time. [Docket](https://github.com/sathesfaction07/docket) |
-| **"Score: 91%"** | The AI had been inventing company rules. Once every reply was read, the true score was 69%. [Holdout](https://github.com/sathesfaction07/holdout) |
-| **"Compliant"** | No rule covered that date, so nothing had been checked at all. [AsOf](https://github.com/sathesfaction07/asof) |
-| **"Complaints are up"** | Or down. The same complaints showed both, depending on whether two names for one problem were counted together. [Mirage](https://github.com/sathesfaction07/mirage) |
-| **"All quiet"** | The problem was still there. The alarm had got used to it, and stayed silent for 21 periods in a row. [Plimsoll](https://github.com/sathesfaction07/plimsoll) |
-
-## How I work
-
-The same eight steps: the problem behind each one, what I do about it, and what changed in testing. Open a step for the projects.
+Here is each step: the problem it deals with, what I do, and what changed in testing. Open one to see its projects, 43 in all.
 
 ### 1. I start with the customer's problem, not the technology
 
@@ -243,8 +215,47 @@ The same eight steps: the problem behind each one, what I do about it, and what 
 - [**Preflight**](https://github.com/sathesfaction07/preflight): Says how sure you can be that a program will start, before you start it. It also finds the broken ones that an ordinary list quietly leaves out.
 - [**Vintage**](https://github.com/sathesfaction07/vintage): Shows how old the information on your screen could be. In its test, old copies made a product seem to change status twice when it hadn't. This raised no such false alarms.
 
-**Where things stand:** My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The demo at the top of this page is live.
+**Where things stand:** My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The shop demo linked on this page is live.
 
 **Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS
 
 </details>
+
+## How I know it works
+
+What should be different afterwards is somebody's day: less dull work, fewer nasty surprises, and people still making the
+decisions that matter. None of that counts until it's proven, so I measure before and after.
+
+<p>
+  <a href="#how-i-know-it-works">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-light-wide.svg" width="860" alt="Before and after. Shop refunds and returns, Handoff: 15 of 32 right, then 29 of 32. Questions about company sales, Tally: 8 of 46, then 45 of 46. Power company bill questions, Holdout: 74%, then 94%. Old programs brought up to date, Upshift: 1 of 22, then 11 of 22.">
+    </picture>
+  </a>
+</p>
+
+How each one was done: [Handoff](https://github.com/sathesfaction07/handoff) · [Tally](https://github.com/sathesfaction07/tally) · [Holdout](https://github.com/sathesfaction07/holdout) · [Upshift](https://github.com/sathesfaction07/upshift)
+
+And four where one mistake is too many:
+
+<table>
+<tr>
+<td width="50%" valign="top"><h3>0 confidential pages</h3>shown in any test search, by an assistant that answers staff questions. The first one had revealed a legal settlement. <a href="https://github.com/sathesfaction07/clearance"><b>Clearance</b></a></td>
+<td width="50%" valign="top"><h3>16 of 16 attacks stopped</h3>when AI was let into a 15-year-old insurance system. All 5 normal tasks still worked. <a href="https://github.com/sathesfaction07/turnstile"><b>Turnstile</b></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>100 of 100 claim forms</h3>accounted for, while the test kept crashing the system. None lost, none handled twice. <a href="https://github.com/sathesfaction07/intake"><b>Intake</b></a></td>
+<td width="50%" valign="top"><h3>10 gaps, all closed</h3>I tried my own safety kit on two businesses it wasn't made for. In one, a tenant could cancel a neighbour's repair. <a href="https://github.com/sathesfaction07/blueprint"><b>Blueprint</b></a></td>
+</tr>
+</table>
+
+<sub>These are test results. The software is real, the companies are invented, and the data is public or made up. No real company
+has used these versions yet. Handoff's figure is from its second release; I later found and closed two holes that test had missed.</sub>
+
+## What's next
+
+I'd like to do this for a team with real customers. If something in your business looks solved and you're not sure it is,
+[I'd like to hear about it](https://www.linkedin.com/in/sanket-sathe/).
