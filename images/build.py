@@ -200,7 +200,75 @@ def path(t, narrow):
     return svg(w, h, [card, *out], title)
 
 
-for name, draw in (("stranger", stranger), ("path", path), ("results", results)):
+CARDS = [  # title, what I do about it, the figure, what the figure means; icons and order come from PATH
+    ("I start with the customer's problem, not the technology",
+     "What a team asks for and what it needs are often two different things, so I find out before I build.",
+     "0 forms lost", "A team asked for AI to read claim forms. It needed to stop losing them."),
+    ("I ask if it's worth building",
+     "The right answer to the wrong question is still a waste of money. So is launching before it's ready.",
+     "72 → 65 hours", "The longest wait, before and after a promise of much faster replies."),
+    ("I compare the options before choosing one",
+     "The popular design gets picked, and its price shows up later. I try them side by side first.",
+     "116 → 0", "Searches with results missing, out of 198, after changing the design."),
+    ("I build AI that acts on its own, and knows where to stop",
+     "It can be wrong quickly, and sound sure about it. So it gets a clear job, firm limits and checks.",
+     "From ½ cent", "For a product search, because two of its four agents don't use AI."),
+    ("I fit AI into how people work",
+     "Good AI goes unused when it gets in people's way. It should show its reasons and let them decide.",
+     "8 languages", "One checker reads product listings in all of them, and gives a person its reasons."),
+    ("I automate the repetitive work",
+     "Skilled people shouldn't spend their days clicking and copying. They should get the few that need thought.",
+     "40+ hours", "Of clicking to check 500 product pages, now done by a program."),
+    ("I get the details right",
+     "Small errors give no warning. They turn up later, in someone's report.",
+     "39 → 0", "Dates read wrongly, by setting the unclear ones aside for a person."),
+    ("I keep things running, and notice when they aren't",
+     "Things break after launch day, often in silence. Even the alarm can be wrong.",
+     "21 in a row", "Times a clever alarm stayed silent while the problem went on."),
+]
+
+
+def card(x, y, w, h, i, t):
+    """One card. With h None, only measures: returns the height it needs."""
+    title, body, figure, meaning = CARDS[i]
+    out = [f'<rect x="{x + .5}" y="{y + .5}" width="{w - 1}" height="{(h or 1) - 1}" rx="12" fill="{t["card"]}" stroke="{t["line"]}"/>',
+           f'<circle cx="{x + 42}" cy="{y + 42}" r="22" fill="{t["ai"]}"/>',
+           f'<path d="{PATH[i][0]}" transform="translate({x + 28.8} {y + 28.8}) scale(1.1)" fill="none" stroke="{t["after"]}" '
+           f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>']
+    lines = wrap(title, 17, w - 100, bold=True)
+    for n, line in enumerate(lines):
+        out.append(words(x + 78, y + (48 if len(lines) == 1 else 37) + 22 * n, line, 17, t["ink"], bold=True))
+    cy = y + 94
+    for line in wrap(body, 15, w - 44):
+        out.append(words(x + 22, cy, line, 15, t["ink"]))
+        cy += 22
+    low = wrap(meaning, 14, w - 44)
+    need = cy - y + 20 + 24 + 20 * len(low) + 4
+    fy = y + (h or need) - 20 * len(low) - 20  # the figure sits at the foot, level across a row
+    out.append(words(x + 22, fy, figure, 24, t["after"], bold=True))
+    for n, line in enumerate(low):
+        out.append(words(x + 22, fy + 23 + 20 * n, line, 14, t["soft"]))
+    return out if h else need
+
+
+def cards(first):
+    def draw(t, narrow):
+        pair, top = (first, first + 1), 16 if first else 0  # space above, so lists stay with the cards over them
+        if narrow:
+            w, gap, out, y = 400, 14, [], top
+            for i in pair:
+                h = card(0, 0, w, None, i, t)
+                out += card(0, y, w, h, i, t)
+                y += h + gap
+            return svg(w, y - gap, out, " / ".join(CARDS[i][0] for i in pair))
+        w = 422
+        h = max(card(0, 0, w, None, i, t) for i in pair)
+        return svg(860, h + top, card(0, top, w, h, pair[0], t) + card(438, top, w, h, pair[1], t), " / ".join(CARDS[i][0] for i in pair))
+    return draw
+
+
+for name, draw in (("stranger", stranger), ("path", path), ("results", results),
+                   *((f"cards-{n + 1}", cards(2 * n)) for n in range(4))):
     for theme, colours in THEMES.items():
         for size in ("wide", "narrow"):
             (HERE / f"{name}-{theme}-{size}.svg").write_text(draw(colours, size == "narrow"), encoding="utf-8", newline="\n")

@@ -55,14 +55,21 @@ invented; the AI isn't. **[Think you could talk it round? Try it yourself](https
 
 ## The same way of working, in 43 projects
 
-Every project needs most of these steps, but a different one is usually the hard part. So that's how they're sorted.
+Every project needs most of these steps, but a different one is usually the hard part. So that's how they're sorted. Open a line under the cards to see the projects.
 
-### 1. I start with the customer's problem, not the technology
-
-What a team asks for and what it needs are often two different things. One asked for AI to read claim forms. What it needed was to stop losing them, and in testing none went missing.
+<p>
+  <a href="#the-same-way-of-working-in-43-projects">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-1-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-1-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-1-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-1-light-wide.svg" width="860" alt="I start with the customer's problem, not the technology. What a team asks for and what it needs are often two different things, so I find out before I build. 0 forms lost: a team asked for AI to read claim forms. It needed to stop losing them. I ask if it's worth building. The right answer to the wrong question is still a waste of money. So is launching before it's ready. 72 → 65 hours: the longest wait, before and after a promise of much faster replies.">
+    </picture>
+  </a>
+</p>
 
 <details>
-<summary><b>See the 4 projects:</b> Handoff, Turnstile, Intake, Blueprint</summary>
+<summary><b>Understand the problem:</b> Handoff, Turnstile, Intake, Blueprint</summary>
 
 - [**Handoff**](https://github.com/sathesfaction07/handoff): A shop's assistant paid refunds it shouldn't, and the shop's order system couldn't be changed. I put a checkpoint between the two, so a refund that breaks the rules can't happen, whatever the AI decides.
 - [**Turnstile**](https://github.com/sathesfaction07/turnstile): Three teams wanted AI on a 15-year-old insurance system, and security refused all three. I built one guarded door: each assistant shows who it is, sees only what its job needs, and files nothing without a person's yes.
@@ -73,12 +80,8 @@ What a team asks for and what it needs are often two different things. One asked
 
 </details>
 
-### 2. I ask whether it's the right thing to build, and when it's ready
-
-The right answer to the wrong question is still a waste of money. One plan was to promise much faster replies. It would have cut the longest wait only from 72 hours to 65.
-
 <details>
-<summary><b>See the 8 projects:</b> Holdout, Afterhours, Deadletter, Litmus, Mirage, AsOf, Plumbline, Errorbar</summary>
+<summary><b>Question the brief:</b> Holdout, Afterhours, Deadletter, Litmus, Mirage, AsOf, Plumbline, Errorbar</summary>
 
 - [**Holdout**](https://github.com/sathesfaction07/holdout): Should the new version replace the old one? The rules were set before the test. Of three new versions, one was good enough: 94% right, up from 74%. The other two were turned down. One had scored 91%, until every reply was read and the true score was 69%.
 - [**Afterhours**](https://github.com/sathesfaction07/afterhours): Promise a reply in one working hour instead of eight, and the longest wait drops only from 72 hours to 65. The weekend is the problem, not the promise.
@@ -93,12 +96,19 @@ The right answer to the wrong question is still a waste of money. One plan was t
 
 </details>
 
-### 3. I compare the options before choosing one
-
-The popular design gets picked, and its price shows up later. Side by side, the same AI got 8 of 46 questions right in one design and 45 in another.
+<p>
+  <a href="#the-same-way-of-working-in-43-projects">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-2-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-2-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-2-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-2-light-wide.svg" width="860" alt="I compare the options before choosing one. The popular design gets picked, and its price shows up later. I try them side by side first. 116 → 0: searches with results missing, out of 198, after changing the design. I build AI that acts on its own, and knows where to stop. It can be wrong quickly, and sound sure about it. So it gets a clear job, firm limits and checks. From ½ cent: for a product search, because two of its four agents don't use AI.">
+    </picture>
+  </a>
+</p>
 
 <details>
-<summary><b>See the 5 projects:</b> Tally, Clearance, Certainty, Marginalia, Crossroads</summary>
+<summary><b>Compare the options:</b> Tally, Clearance, Certainty, Marginalia, Crossroads</summary>
 
 - [**Tally**](https://github.com/sathesfaction07/tally): I gave the same 46 questions about company sales to three designs. AI alone got 8 right. AI with written definitions got 39. AI that picks from agreed definitions, while code does the sums, got 45.
 - [**Clearance**](https://github.com/sathesfaction07/clearance): Staff must never be shown a page they can't open. The obvious fix, hiding results after the search, left gaps in 116 of 198 searches. Checking permission before the search left none.
@@ -110,29 +120,32 @@ The popular design gets picked, and its price shows up later. Side by side, the 
 
 </details>
 
-### 4. I build AI that acts on its own, and knows where to stop
-
-AI that acts alone can be wrong quickly, and sound sure about it. So it gets a clear job, firm limits, and something that checks its work.
-
 <details>
-<summary><b>See the 5 projects:</b> Upshift, Echelon, Candor, Shelfwise, Smokesignal</summary>
+<summary><b>Build AI that acts:</b> Upshift, Echelon, Candor, Shelfwise, Smokesignal</summary>
 
 - [**Upshift**](https://github.com/sathesfaction07/upshift): An AI agent updates old programs by itself. It can't touch the tests, and it can't say "done" while one fails. With it, 11 of 22 real programs were updated with no one's help. The standard tool alone managed 1.
 - [**Echelon**](https://github.com/sathesfaction07/echelon): A team of AI agents that works like a company: managers split up the job and review what comes back, point by point, with evidence. Six pieces of software it built are there to read.
 - [**Candor**](https://github.com/sathesfaction07/candor): An assistant that would rather say "I don't know" than guess. It writes a precise question for an expert, saves the answer, and can use it when the question comes up again.
-- [**Shelfwise**](https://github.com/sathesfaction07/shelfwise): Four agents find products, read the reviews, compare prices and recommend one. Two of the four never use AI, because sums don't need it. That keeps a search to about half a cent.
+- [**Shelfwise**](https://github.com/sathesfaction07/shelfwise): Four agents find products, read the reviews, compare prices and recommend one. Two of the four never use AI, because sums don't need it. A search can cost as little as half a cent.
 - [**Smokesignal**](https://github.com/sathesfaction07/smokesignal): Reads customer reviews for signs of danger, such as a battery catching fire, and emails an alert for the serious ones. Costs under half a cent a product, and stops at a daily spending limit.
 
 **Worked with:** Google ADK · LangGraph · Claude and Amazon Nova on AWS Bedrock
 
 </details>
 
-### 5. I fit AI into the work people already do
-
-Good AI goes unused when it ignores how people already work. So a reviewer sees why something was flagged, with the evidence, and still makes the decision.
+<p>
+  <a href="#the-same-way-of-working-in-43-projects">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-3-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-3-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-3-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-3-light-wide.svg" width="860" alt="I fit AI into how people work. Good AI goes unused when it gets in people's way. It should show its reasons and let them decide. 8 languages: one checker reads product listings in all of them, and gives a person its reasons. I automate the repetitive work. Skilled people shouldn't spend their days clicking and copying. They should get the few that need thought. 40+ hours: of clicking to check 500 product pages, now done by a program.">
+    </picture>
+  </a>
+</p>
 
 <details>
-<summary><b>See the 4 projects:</b> Vigil, Tells, Lookalike, Squint</summary>
+<summary><b>Fit it into real work:</b> Vigil, Tells, Lookalike, Squint</summary>
 
 - [**Vigil**](https://github.com/sathesfaction07/vigil): Checks product listings in eight languages. Free word checks run first and the AI reads what they found, so its answer comes with reasons. A person always makes the decision.
 - [**Tells**](https://github.com/sathesfaction07/tells): Catches sellers who get a product approved and then swap the photos. It pulls the history together from separate systems, and can ask the AI for a second view only when the evidence is mixed.
@@ -143,12 +156,8 @@ Good AI goes unused when it ignores how people already work. So a reviewer sees 
 
 </details>
 
-### 6. I take repetitive work off people's hands
-
-Skilled people shouldn't spend their days clicking and copying. Checking 500 product pages by hand takes over 40 hours. Here a program does the clicking, and people read the results.
-
 <details>
-<summary><b>See the 4 projects:</b> Twinlane, Firstsight, Headcount, Inkgate</summary>
+<summary><b>Automate the dull part:</b> Twinlane, Firstsight, Headcount, Inkgate</summary>
 
 - [**Twinlane**](https://github.com/sathesfaction07/twinlane): Checking 500 product pages by hand is more than 40 hours of clicking. This checks five at a time, sends simple ones down a faster route, and gives reviewers a colour-coded spreadsheet.
 - [**Firstsight**](https://github.com/sathesfaction07/firstsight): Collects search results for many products and regions at once, a job estimated to drop from two hours to about 20 minutes. It remembers when each product first appeared. Tested on sample pages, not a live site.
@@ -159,12 +168,19 @@ Skilled people shouldn't spend their days clicking and copying. Checking 500 pro
 
 </details>
 
-### 7. I get the details right
-
-Small errors give no warning. A usual date reader got 39 dates wrong without a word. Mine got none wrong, and set 48 aside for a person.
+<p>
+  <a href="#the-same-way-of-working-in-43-projects">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-4-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-4-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-4-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/cards-4-light-wide.svg" width="860" alt="I get the details right. Small errors give no warning. They turn up later, in someone's report. 39 → 0: dates read wrongly, by setting the unclear ones aside for a person. I keep things running, and notice when they aren't. Things break after launch day, often in silence. Even the alarm can be wrong. 21 in a row: times a clever alarm stayed silent while the problem went on.">
+    </picture>
+  </a>
+</p>
 
 <details>
-<summary><b>See the 8 projects:</b> Docket, Kinship, Doubletake, Meridian, Polarity, Denominator, Parallax, Shoehorn</summary>
+<summary><b>Get the details right:</b> Docket, Kinship, Doubletake, Meridian, Polarity, Denominator, Parallax, Shoehorn</summary>
 
 - [**Docket**](https://github.com/sathesfaction07/docket): A shared case tracker to replace a spreadsheet. In a test with eight people typing at once, the simple version said "saved" and lost 17 of 24 notes. This one keeps a note or tells you it didn't.
 - [**Kinship**](https://github.com/sathesfaction07/kinship): Finds records about the same company when its name is spelled differently. One method scored higher, but gave a different answer each time the rows were shuffled. I kept the one you can repeat.
@@ -179,12 +195,8 @@ Small errors give no warning. A usual date reader got 39 dates wrong without a w
 
 </details>
 
-### 8. I keep things running, and notice when they aren't
-
-Things break after launch day, often in silence. So I test every change to my main projects automatically, and build software that slows down before it falls over.
-
 <details>
-<summary><b>See the 5 projects:</b> Switchyard, Ballast, Plimsoll, Preflight, Vintage</summary>
+<summary><b>Keep it running:</b> Switchyard, Ballast, Plimsoll, Preflight, Vintage</summary>
 
 - [**Switchyard**](https://github.com/sathesfaction07/switchyard): Runs many jobs at once without knocking over the service they depend on. When that service struggles, it holds back, then sends one test request before letting the rest through.
 - [**Ballast**](https://github.com/sathesfaction07/ballast): A large download that slows itself down when memory runs low, and stops cleanly before the disk fills. It saves its place, so a stopped job carries on where it left off.
