@@ -49,7 +49,7 @@ Here is what happened in between.
 | **Get the details right** | If the connection drops halfway through a refund, it still can't be paid twice. |
 | **Keep it running** | After it passed, I kept trying to break it. I found two ways past my own rules, and closed both. |
 
-**The result:** 29 of 32 test customers handled correctly, up from 15. The conversation above is a real recording, shortened. The shop is
+**The result:** 29 of 32 test customers handled correctly by the second release, up from 15. The conversation above is a real recording, shortened. The shop is
 invented; the AI isn't. **[Think you could talk it round? Try it yourself](https://handoff-demo-29w3.onrender.com)**
 (it can take a minute to wake up), or [read the full story](https://github.com/sathesfaction07/handoff).
 
@@ -188,6 +188,8 @@ Deciding what's worth building, taking over repetitive work, getting the details
 What should be different afterwards is somebody's day: less dull work, fewer nasty surprises, and people still making the
 decisions that matter. None of that counts until it's proven, so I measure before and after.
 
+These are test results, with invented companies and no real customers yet. Each project's page shows how it was tested.
+
 <p>
   <a href="#does-it-work">
     <picture>
@@ -213,6 +215,3 @@ And four where one mistake is too many:
 <td width="50%" valign="top"><h3>39 → 0</h3>dates misread. When a date could mean two things, it says so instead of guessing. <a href="https://github.com/sathesfaction07/doubletake"><b>Doubletake</b></a></td>
 </tr>
 </table>
-
-<sub>Every figure here is a test result, and each project's page explains its test. The software is real, the companies are invented, and the data is public or made up. No real company
-has used these versions yet. Handoff's figure is from its second release; I later found and closed two holes that test had missed.</sub>
