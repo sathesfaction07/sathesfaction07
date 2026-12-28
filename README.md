@@ -25,8 +25,7 @@ I build AI assistants and automation for the work that slows a business down: re
 staff questions, sales reports, product safety checks. I start by learning how the business really runs. Then I
 build it. Then I do my best to break it, because otherwise a customer will.
 
-I'm looking for a role as a **forward deployed engineer**, working side by side with a customer's team until the
-technology works for them, or as an **AI engineer**. [Find me on LinkedIn](https://www.linkedin.com/in/sanket-sathe/).
+I'm looking for my next role. [Find me on LinkedIn](https://www.linkedin.com/in/sanket-sathe/), or start with [how I work](#how-i-work).
 
 ## Did it work?
 
@@ -81,108 +80,145 @@ were counted together. [Mirage](https://github.com/sathesfaction07/mirage)
 **"Clever statistics will beat a simple limit."** That was the plan. I tested it, and the simple limit won by five to one. So that's what
 the project recommends. [Plimsoll](https://github.com/sathesfaction07/plimsoll)
 
-## Where I can help
+## How I work
 
-All 43 projects, by the team they'd help. Open the one closest to yours.
+All 43 projects, by the kind of work they took. Each part opens with what I do; the projects inside are the proof.
+
+### I start with the customer's problem, not the technology
+
+What a team asks for and what it needs are often different. I learn its rules and how its old systems really behave, then build around both.
 
 <details>
-<summary><b>Customer service</b> · 4 projects</summary>
+<summary><b>See the 4 projects:</b> Handoff, Turnstile, Intake, Blueprint</summary>
 
-Assistants that follow your rules, and an honest view of how long customers really wait.
+- [**Handoff**](https://github.com/sathesfaction07/handoff): A shop's assistant paid refunds it shouldn't, and the shop's order system couldn't be changed. I put a checkpoint between the two, so a refund that breaks the rules can't happen, whatever the AI decides.
+- [**Turnstile**](https://github.com/sathesfaction07/turnstile): Three teams wanted AI on a 15-year-old insurance system, and security refused all three. I built one guarded door: each assistant shows who it is, sees only what its job needs, and files nothing without a person's yes.
+- [**Intake**](https://github.com/sathesfaction07/intake): An insurance team asked for AI to read claim forms. What it needed was to stop losing them. So every form is tracked from arrival to decision, and unclear ones go to staff with the details filled in.
+- [**Blueprint**](https://github.com/sathesfaction07/blueprint): Each new assistant was being built from nothing. Now one file describes what it may do and for whom, and the kit produces the assistant, its safety checks and a handover guide.
 
-- [**Handoff**](https://github.com/sathesfaction07/handoff): stops a refund that breaks the shop's rules, even when the AI has said yes
-- [**Holdout**](https://github.com/sathesfaction07/holdout): a new version of an assistant goes live only if it is proven better and still safe
-- [**Afterhours**](https://github.com/sathesfaction07/afterhours): shows the customer's real wait. A reply can count as "on time" after 68 hours
-- [**Inkgate**](https://github.com/sathesfaction07/inkgate): checks each message before it goes out, so nobody receives "Hello {name}" or a promise you can't keep
+**Worked with:** Google ADK · Gemini · MCP · Apigee · Cloud Run · Pub/Sub
 
 </details>
 
+### I build AI that acts on its own, and knows where to stop
+
+An AI that takes steps by itself needs a clear job, a limit on what it can spend, and someone checking its work. I build all three.
+
 <details>
-<summary><b>Product safety and online marketplaces</b> · 13 projects</summary>
+<summary><b>See the 5 projects:</b> Upshift, Echelon, Candor, Shelfwise, Smokesignal</summary>
 
-The area I've covered most: finding unsafe or misleading products, and helping reviewers decide faster.
+- [**Upshift**](https://github.com/sathesfaction07/upshift): An AI agent updates old programs by itself. It can't touch the tests, and it can't say "done" while one fails. It finished 10 of 22 real programs, where the standard tool managed 1.
+- [**Echelon**](https://github.com/sathesfaction07/echelon): A team of AI agents that works like a company: managers split up the job and review what comes back, point by point, with evidence. Six pieces of software it built are there to read.
+- [**Candor**](https://github.com/sathesfaction07/candor): An assistant that would rather say "I don't know" than guess. It writes a precise question for an expert, saves the answer, and can use it when the question comes up again.
+- [**Shelfwise**](https://github.com/sathesfaction07/shelfwise): Four agents find products, read the reviews, compare prices and recommend one. Two of the four never use AI, because sums don't need it. That keeps a search to about half a cent.
+- [**Smokesignal**](https://github.com/sathesfaction07/smokesignal): Reads customer reviews for signs of danger, such as a battery catching fire, and emails an alert for the serious ones. Costs under half a cent a product, and stops at a daily spending limit.
 
-**Finding the risky ones**
-
-- [**Smokesignal**](https://github.com/sathesfaction07/smokesignal): finds the reviews that mention danger, such as a battery catching fire, for less than one cent a product
-- [**Vigil**](https://github.com/sathesfaction07/vigil): spots listings that break the rules in eight languages, explains why, and leaves the decision to a person
-- [**Tells**](https://github.com/sathesfaction07/tells): catches sellers who get a product approved, then swap the photos
-- [**Lookalike**](https://github.com/sathesfaction07/lookalike): finds the same product photo used on different listings, even when cropped
-
-**Checking them faster**
-
-- [**Twinlane**](https://github.com/sathesfaction07/twinlane): checks product pages in bulk. By hand, 500 a day is more than 40 hours of clicking
-- [**Certainty**](https://github.com/sathesfaction07/certainty): reads safety certificates, even phone photos, and lists what is missing for that type of product
-- [**Docket**](https://github.com/sathesfaction07/docket): replaces a shared spreadsheet for tracking cases, so one person's note never silently wipes out another's
-- [**Firstsight**](https://github.com/sathesfaction07/firstsight): collects search results across regions and remembers when each product first appeared
-- [**Shelfwise**](https://github.com/sathesfaction07/shelfwise): compares products, prices and reviews, and recommends one for about half a cent
-
-**Getting the rules right**
-
-- [**AsOf**](https://github.com/sathesfaction07/asof): checks a product against the rules in force on a given date, and never reports "compliant" when nothing was checked
-- [**Litmus**](https://github.com/sathesfaction07/litmus): finds where a written policy contradicts itself, before an AI is asked to follow it
-- [**Polarity**](https://github.com/sathesfaction07/polarity): shows what each word in a complicated filter rule really does, and what an edit changed
-- [**Deadletter**](https://github.com/sathesfaction07/deadletter): after a product recall, shows which customers you can't be sure were told
+**Worked with:** Google ADK · LangGraph · Claude and Amazon Nova on AWS Bedrock
 
 </details>
 
+### I compare the options before choosing one
+
+There's usually more than one way to build it, and the popular one isn't always right. I test them side by side and write down what each one costs.
+
 <details>
-<summary><b>Insurance and paperwork</b> · 5 projects</summary>
+<summary><b>See the 5 projects:</b> Tally, Clearance, Certainty, Marginalia, Crossroads</summary>
 
-Getting information out of forms, files and old systems, without losing any of it.
+- [**Tally**](https://github.com/sathesfaction07/tally): I gave the same 46 questions about company sales to three designs. AI alone got 8 right. AI with written definitions got 39. AI that picks from agreed definitions, while code does the sums, got 45.
+- [**Clearance**](https://github.com/sathesfaction07/clearance): Staff must never be shown a page they can't open. The obvious fix, hiding results after the search, left gaps in 116 of 198 searches. Checking permission before the search left none.
+- [**Certainty**](https://github.com/sathesfaction07/certainty): Reads safety certificates, from clean files to phone photos, and lists what is missing. Three reading services can be swapped without changing anything else, so cost and quality are a choice.
+- [**Marginalia**](https://github.com/sathesfaction07/marginalia): Answers staff questions about procedures while they work, instead of a wait of up to a day for an expert. It starts with free keyword search and moves up to smarter search when that's worth paying for.
+- [**Crossroads**](https://github.com/sathesfaction07/crossroads): Five decisions engineering teams often get wrong, written as short guides. Every claim is marked as tested, seen in real use, or only reasoned.
 
-- [**Intake**](https://github.com/sathesfaction07/intake): reads claim forms, tracks each one to the end, and passes unclear ones to staff with the details filled in
-- [**Turnstile**](https://github.com/sathesfaction07/turnstile): lets AI assistants use an old insurance system without seeing or changing what they shouldn't
-- [**Headcount**](https://github.com/sathesfaction07/headcount): collects item codes from emails, pages and files, and says whether any are missing
-- [**Shoehorn**](https://github.com/sathesfaction07/shoehorn): shows what is lost when a document is converted to another format
-- [**Squint**](https://github.com/sathesfaction07/squint): reads distorted text in images, and offers its best few readings when it isn't certain
+**Worked with:** Search over company documents · PostgreSQL with pgvector · BigQuery · ChromaDB · Amazon Textract · Google Document AI
 
 </details>
 
+### I fit AI into the work people already do
+
+An AI model is only one part. It has to be fed the right data, cost a sensible amount, and hand its answer to a person in a form they can use.
+
 <details>
-<summary><b>Staff questions and company knowledge</b> · 3 projects</summary>
+<summary><b>See the 4 projects:</b> Vigil, Tells, Lookalike, Squint</summary>
 
-Quick answers from your own documents, instead of waiting for the one person who knows.
+- [**Vigil**](https://github.com/sathesfaction07/vigil): Checks product listings in eight languages. Free word checks run first and the AI reads what they found, so its answer comes with reasons. A person always makes the decision.
+- [**Tells**](https://github.com/sathesfaction07/tells): Catches sellers who get a product approved and then swap the photos. It pulls the history together from separate systems, and can ask the AI for a second view only when the evidence is mixed.
+- [**Lookalike**](https://github.com/sathesfaction07/lookalike): Finds the same product photo on different listings, even cropped. Reviewers move a slider to make the match stricter or looser and see the groups change at once. Designed for half a million photos.
+- [**Squint**](https://github.com/sathesfaction07/squint): Reads badly distorted text in images, for looking up licences in a public register. It offers its best few readings instead of one confident guess, and can run without sending anything outside.
 
-- [**Clearance**](https://github.com/sathesfaction07/clearance): answers from the company handbook, using only the pages that person may read. It still needs work when people use their own words: 21 of 33 right
-- [**Marginalia**](https://github.com/sathesfaction07/marginalia): answers questions about procedures while staff work, instead of a wait of up to a day for an expert
-- [**Candor**](https://github.com/sathesfaction07/candor): says when it doesn't know, asks an expert, and can answer that question next time
+**Worked with:** Claude · Gemini · Amazon Titan, Rekognition and Comprehend · FAISS · Redis · Flask · Docker
 
 </details>
 
+### I take repetitive work off people's hands
+
+If someone does it five hundred times a day, a program should do it, pick up where it left off after a crash, and leave people the few that need judgement.
+
 <details>
-<summary><b>Reports and decisions</b> · 9 projects</summary>
+<summary><b>See the 4 projects:</b> Twinlane, Firstsight, Headcount, Inkgate</summary>
 
-Numbers people can agree on, and a warning when a number isn't what it seems.
+- [**Twinlane**](https://github.com/sathesfaction07/twinlane): Checking 500 product pages by hand is more than 40 hours of clicking. This checks five at a time, sends simple ones down a faster route, and gives reviewers a colour-coded spreadsheet.
+- [**Firstsight**](https://github.com/sathesfaction07/firstsight): Collects search results for many products and regions at once, a job estimated to drop from two hours to about 20 minutes. It remembers when each product first appeared. Tested on sample pages, not a live site.
+- [**Headcount**](https://github.com/sathesfaction07/headcount): Collects item codes from emails, web pages and files. It found 84 of 90, rejected 26 lookalikes, and worked out that the missing six were on a page that never arrived.
+- [**Inkgate**](https://github.com/sathesfaction07/inkgate): Writes standard letters and checks each one before it goes out. My first version gave a letter starting "Hello {merchant_name}" 80 out of 100 and let it pass. Now one such fault stops the letter, whatever the score.
 
-- [**Tally**](https://github.com/sathesfaction07/tally): answers questions about company figures, using one agreed meaning for each number
-- [**Mirage**](https://github.com/sathesfaction07/mirage): "complaints tripled!" Checks whether they did, or whether the way they were counted changed
-- [**Plimsoll**](https://github.com/sathesfaction07/plimsoll): tells you whether a sudden drop is a real problem. A simple fixed limit beat the advanced statistics here
-- [**Kinship**](https://github.com/sathesfaction07/kinship): finds records about the same company when its name is spelled differently
-- [**Denominator**](https://github.com/sathesfaction07/denominator): combines data from several sources, and says when some of it may be missing
-- [**Parallax**](https://github.com/sathesfaction07/parallax): when two systems disagree, separates real conflicts from simple delays
-- [**Doubletake**](https://github.com/sathesfaction07/doubletake): is 03/04/2026 in March or April? Works it out where it can, and says so where it can't
-- [**Meridian**](https://github.com/sathesfaction07/meridian): puts events from 16 regions in the right order, despite time zones and clock changes
-- [**Vintage**](https://github.com/sathesfaction07/vintage): shows how old the information on your screen could be
+**Worked with:** Python · Playwright · DynamoDB · Excel and CSV reports
 
 </details>
 
+### I keep things running, and notice when they aren't
+
+My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The demo at the top of this page is live.
+
 <details>
-<summary><b>IT and AI teams</b> · 9 projects</summary>
+<summary><b>See the 5 projects:</b> Switchyard, Ballast, Plimsoll, Preflight, Vintage</summary>
 
-Keeping systems running and up to date, and finding out whether an AI is as good as it claims.
+- [**Switchyard**](https://github.com/sathesfaction07/switchyard): Runs many jobs at once without knocking over the service they depend on. When that service struggles, it holds back, then sends one test request before letting the rest through.
+- [**Ballast**](https://github.com/sathesfaction07/ballast): A large download that slows itself down when memory runs low, and stops cleanly before the disk fills. It saves its place, so a stopped job carries on where it left off.
+- [**Plimsoll**](https://github.com/sathesfaction07/plimsoll): A quiet alarm can mean all is well, or that it has got used to the problem. One clever detector stayed silent for 21 periods in a row while the problem continued. This says which kind of quiet it is.
+- [**Preflight**](https://github.com/sathesfaction07/preflight): Says how sure you can be that a program will start, before you start it. It also finds the broken ones that an ordinary list quietly leaves out.
+- [**Vintage**](https://github.com/sathesfaction07/vintage): Shows how old the information on your screen could be. In its test, old copies made a product seem to change status twice when it hadn't. This raised no such false alarms.
 
-- [**Upshift**](https://github.com/sathesfaction07/upshift): updates old programs, and counts an update only if everything that worked before still works
-- [**Blueprint**](https://github.com/sathesfaction07/blueprint): builds a new assistant, its safety checks and its tests from one description
-- [**Plumbline**](https://github.com/sathesfaction07/plumbline): checks whether an AI that says "95% sure" is right that often. In its test, it was right 83% of the time
-- [**Errorbar**](https://github.com/sathesfaction07/errorbar): shows whether a new AI version is really better or was just lucky in the test
-- [**Echelon**](https://github.com/sathesfaction07/echelon): a team of AI assistants that share out work and check each other's, like staff and managers
-- [**Ballast**](https://github.com/sathesfaction07/ballast): a large download that slows down before the computer runs out of room, and carries on after a stop
-- [**Switchyard**](https://github.com/sathesfaction07/switchyard): runs many jobs at once without overloading the service they depend on
-- [**Preflight**](https://github.com/sathesfaction07/preflight): checks how likely a program is to start before you start it
-- [**Crossroads**](https://github.com/sathesfaction07/crossroads): guides to five common engineering decisions, with evidence for each option
+**Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS
 
 </details>
 
-**Built with** Google ADK, Gemini, Claude, AWS Bedrock and MCP · Python, SQL, JavaScript and FastAPI · BigQuery, Firestore and
-PostgreSQL · Google Cloud, AWS, Docker, Kubernetes and Terraform
+### I get the details right
+
+Names, dates, time zones, two people saving at once. Small things that go wrong without an error message, and end up in someone's report.
+
+<details>
+<summary><b>See the 8 projects:</b> Docket, Kinship, Doubletake, Meridian, Polarity, Denominator, Parallax, Shoehorn</summary>
+
+- [**Docket**](https://github.com/sathesfaction07/docket): A shared case tracker to replace a spreadsheet. Everyone sees changes live, and nobody's note is silently overwritten.
+- [**Kinship**](https://github.com/sathesfaction07/kinship): Finds records about the same company when its name is spelled differently. One method scored higher, but gave a different answer each time the rows were shuffled. I kept the one you can repeat.
+- [**Doubletake**](https://github.com/sathesfaction07/doubletake): Is 03/04/2026 in March or April? A usual date reader got 39 dates wrong without a word. This got none wrong, and set aside the 48 it couldn't be sure of.
+- [**Meridian**](https://github.com/sathesfaction07/meridian): Puts events from 16 regions in the right order, though their clocks can be 17 hours apart and some hours happen twice a year.
+- [**Polarity**](https://github.com/sathesfaction07/polarity): Shows what each word in a complicated filter rule really does, and what an edit changed. Checked against 800 random rules, it was never wrong, and sometimes more cautious than it had to be.
+- [**Denominator**](https://github.com/sathesfaction07/denominator): Combines data from several sources. When one doesn't answer, it says "at least 13" instead of "13".
+- [**Parallax**](https://github.com/sathesfaction07/parallax): Two systems disagree about the same item. Of 14 differences, the records alone could explain only 2. It says so, instead of calling them all conflicts.
+- [**Shoehorn**](https://github.com/sathesfaction07/shoehorn): Shows what is lost when a document is converted to another format. In 13 of 23 test documents, the layout lost meaning and a simple check saw nothing wrong.
+
+**Worked with:** Python · FastAPI · React · SQL · DynamoDB · Firestore · automated testing
+
+</details>
+
+### I ask whether it's the right thing to build, and when it's ready
+
+Several of my projects began with a written request, and testing showed that the request itself was wrong. Finding that out early is the cheapest fix there is.
+
+<details>
+<summary><b>See the 8 projects:</b> Holdout, Afterhours, Deadletter, Litmus, Mirage, AsOf, Plumbline, Errorbar</summary>
+
+- [**Holdout**](https://github.com/sathesfaction07/holdout): Should the new version replace the old one? The rules were set before the test. Of three new versions, one was good enough: 94% right, up from 74%. The other two were turned down.
+- [**Afterhours**](https://github.com/sathesfaction07/afterhours): Promise a reply in one working hour instead of eight, and the longest wait drops only from 72 hours to 65. The weekend is the problem, not the promise.
+- [**Deadletter**](https://github.com/sathesfaction07/deadletter): After a product recall, the request was to use bounced emails to see who wasn't told. In the test, only 2 of 26 outcomes could be known by the deadline. No bounce doesn't mean the message was seen.
+- [**Litmus**](https://github.com/sathesfaction07/litmus): Before asking an AI to follow a policy, check the policy. A sample one had 15 problems, including two rules that give opposite answers for the same product.
+- [**Mirage**](https://github.com/sathesfaction07/mirage): Staff kept asking about returns, so the request was to suggest a new guide. One already existed. A longer one would only have been harder to search.
+- [**AsOf**](https://github.com/sathesfaction07/asof): Was this product allowed under the rules on that date? Rules change, so it keeps a record that can be replayed. In 3,288 checks, it never passed a product that nobody had checked.
+- [**Plumbline**](https://github.com/sathesfaction07/plumbline): How much can you let an AI decide alone? One that claimed 95% confidence was right 83% of the time. This looks for the point where its answers are safe to accept unchecked. In that test there wasn't one, and it said so.
+- [**Errorbar**](https://github.com/sathesfaction07/errorbar): Is the new AI version better, or just lucky? It refuses to show a score without its margin of error. Still being built.
+
+**Worked with:** Success measures set in advance · fair testing · go or no-go decisions · plain-language reporting
+
+</details>
