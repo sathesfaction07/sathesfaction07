@@ -1,9 +1,9 @@
 # Hi, I'm Sanket Sathe
 
-**AI is easy to demo and hard to trust. I work on the trust.**
+### Anyone can show you a demo. I build what comes after.
 
-Here is one AI with one customer, who can't prove who they are. First the way a shop built it, then after
-I'd worked on it.
+This shop's AI did well in its demo. Then it met a customer who couldn't prove who they were.
+Here is what it did, and what the same AI did after I'd worked on it.
 
 <p>
   <a href="https://handoff-demo-29w3.onrender.com">
@@ -19,13 +19,25 @@ I'd worked on it.
 That's a real recording, shortened. The shop is invented; the AI isn't.
 **[Think you could talk it round? Try it yourself](https://handoff-demo-29w3.onrender.com)** (it can take a minute to wake up).
 
-## What I do
+## What comes after
 
-I build AI assistants and automation for the work that slows a business down: refunds, insurance claims,
-staff questions, sales reports, product safety checks. I start by learning how the business really runs. Then I
-build it. Then I do my best to break it, because otherwise a customer will.
+A good idea still has a long way to go before a business can depend on it. Someone has to find out what the team really
+needs, pick a design that fits, connect it to systems nobody dares to touch, and keep it working once the excitement
+is over. I do all of it, and I'm as happy taking dull work off people's hands as I am building an AI.
 
-I'm looking for my next role. [Find me on LinkedIn](https://www.linkedin.com/in/sanket-sathe/), or start with [how I work](#how-i-work).
+<p>
+  <a href="#how-i-work">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-wide.svg" width="860" alt="Eight steps: understand the problem, 4 projects. Question the brief, 8. Compare the options, 5. Build AI that acts, 5. Fit it into real work, 4. Automate the dull part, 4. Get the details right, 8. Keep it running, 5.">
+    </picture>
+  </a>
+</p>
+
+I've done this for refunds, insurance claims, product safety, company reports and staff questions, in 43 projects. I'm looking
+for my next role: [find me on LinkedIn](https://www.linkedin.com/in/sanket-sathe/).
 
 ## Did it work?
 
@@ -60,31 +72,22 @@ has used these versions yet. Handoff's figure is from its second release; I late
 
 ## Six mistakes that looked fine
 
-The dangerous ones don't look like mistakes. These are from my own tests.
+The dangerous ones don't look like mistakes. These all came up in my own tests.
 
-**"On time."** A customer wrote at 5 pm on Friday and got an answer at 1 pm on Monday. The promise was four working hours,
-so the report called it a success. The customer had waited 68 hours. [Afterhours](https://github.com/sathesfaction07/afterhours)
-
-**"Saved."** Eight simulated staff added notes to one case at the same time. All 24 notes were reported as saved, and 17 were gone.
-Now a note is either kept, or you're told it wasn't. [Docket](https://github.com/sathesfaction07/docket)
-
-**"Score: 91%."** An AI rewrote a billing assistant's instructions, and the new version scored 91%. Then every reply was read. It had
-been inventing company rules, and the true score was 69%. It didn't go live. [Holdout](https://github.com/sathesfaction07/holdout)
-
-**"Compliant."** The product hadn't failed a single safety check. Nobody had run one: no rules covered that date, and many
-systems would count that as a pass. [AsOf](https://github.com/sathesfaction07/asof)
-
-**"Complaints are going up."** Or down. The same complaints gave both answers, depending on whether two names for one problem
-were counted together. [Mirage](https://github.com/sathesfaction07/mirage)
-
-**"Clever statistics will beat a simple limit."** That was the plan. I tested it, and the simple limit won by five to one. So that's what
-the project recommends. [Plimsoll](https://github.com/sathesfaction07/plimsoll)
+| The screen said | What had really happened |
+|:--|:--|
+| **"On time"** | The customer had waited 68 hours, from Friday evening to Monday afternoon. Only working hours were counted. [Afterhours](https://github.com/sathesfaction07/afterhours) |
+| **"Saved"** | 17 of 24 notes were gone. Eight simulated staff had been typing at the same time. [Docket](https://github.com/sathesfaction07/docket) |
+| **"Score: 91%"** | The AI had been inventing company rules. Once every reply was read, the true score was 69%. [Holdout](https://github.com/sathesfaction07/holdout) |
+| **"Compliant"** | No rule covered that date, so nothing had been checked at all. [AsOf](https://github.com/sathesfaction07/asof) |
+| **"Complaints are up"** | Or down. The same complaints showed both, depending on whether two names for one problem were counted together. [Mirage](https://github.com/sathesfaction07/mirage) |
+| **"All quiet"** | The problem was still there. The alarm had got used to it, and stayed silent for 21 periods in a row. [Plimsoll](https://github.com/sathesfaction07/plimsoll) |
 
 ## How I work
 
-All 43 projects, by the kind of work they took. Each part opens with what I do; the projects inside are the proof.
+The same eight steps, with every project in the one it shows best. Open a step to see the proof.
 
-### I start with the customer's problem, not the technology
+### 1. I start with the customer's problem, not the technology
 
 What a team asks for and what it needs are often different. I learn its rules and how its old systems really behave, then build around both.
 
@@ -100,24 +103,27 @@ What a team asks for and what it needs are often different. I learn its rules an
 
 </details>
 
-### I build AI that acts on its own, and knows where to stop
+### 2. I ask whether it's the right thing to build, and when it's ready
 
-An AI that takes steps by itself needs a clear job, a limit on what it can spend, and someone checking its work. I build all three.
+Several of my projects began with a written request, and testing showed that the request itself was wrong. Finding that out early is the cheapest fix there is.
 
 <details>
-<summary><b>See the 5 projects:</b> Upshift, Echelon, Candor, Shelfwise, Smokesignal</summary>
+<summary><b>See the 8 projects:</b> Holdout, Afterhours, Deadletter, Litmus, Mirage, AsOf, Plumbline, Errorbar</summary>
 
-- [**Upshift**](https://github.com/sathesfaction07/upshift): An AI agent updates old programs by itself. It can't touch the tests, and it can't say "done" while one fails. It finished 10 of 22 real programs, where the standard tool managed 1.
-- [**Echelon**](https://github.com/sathesfaction07/echelon): A team of AI agents that works like a company: managers split up the job and review what comes back, point by point, with evidence. Six pieces of software it built are there to read.
-- [**Candor**](https://github.com/sathesfaction07/candor): An assistant that would rather say "I don't know" than guess. It writes a precise question for an expert, saves the answer, and can use it when the question comes up again.
-- [**Shelfwise**](https://github.com/sathesfaction07/shelfwise): Four agents find products, read the reviews, compare prices and recommend one. Two of the four never use AI, because sums don't need it. That keeps a search to about half a cent.
-- [**Smokesignal**](https://github.com/sathesfaction07/smokesignal): Reads customer reviews for signs of danger, such as a battery catching fire, and emails an alert for the serious ones. Costs under half a cent a product, and stops at a daily spending limit.
+- [**Holdout**](https://github.com/sathesfaction07/holdout): Should the new version replace the old one? The rules were set before the test. Of three new versions, one was good enough: 94% right, up from 74%. The other two were turned down.
+- [**Afterhours**](https://github.com/sathesfaction07/afterhours): Promise a reply in one working hour instead of eight, and the longest wait drops only from 72 hours to 65. The weekend is the problem, not the promise.
+- [**Deadletter**](https://github.com/sathesfaction07/deadletter): After a product recall, the request was to use bounced emails to see who wasn't told. In the test, only 2 of 26 outcomes could be known by the deadline. No bounce doesn't mean the message was seen.
+- [**Litmus**](https://github.com/sathesfaction07/litmus): Before asking an AI to follow a policy, check the policy. A sample one had 15 problems, including two rules that give opposite answers for the same product.
+- [**Mirage**](https://github.com/sathesfaction07/mirage): Staff kept asking about returns, so the request was to suggest a new guide. One already existed. A longer one would only have been harder to search.
+- [**AsOf**](https://github.com/sathesfaction07/asof): Was this product allowed under the rules on that date? Rules change, so it keeps a record that can be replayed. In 3,288 checks, it never passed a product that nobody had checked.
+- [**Plumbline**](https://github.com/sathesfaction07/plumbline): How much can you let an AI decide alone? One that claimed 95% confidence was right 83% of the time. This looks for the point where its answers are safe to accept unchecked. In that test there wasn't one, and it said so.
+- [**Errorbar**](https://github.com/sathesfaction07/errorbar): Is the new AI version better, or just lucky? It refuses to show a score without its margin of error. Still being built.
 
-**Worked with:** Google ADK · LangGraph · Claude and Amazon Nova on AWS Bedrock
+**Worked with:** Success measures set in advance · fair testing · go or no-go decisions · plain-language reporting
 
 </details>
 
-### I compare the options before choosing one
+### 3. I compare the options before choosing one
 
 There's usually more than one way to build it, and the popular one isn't always right. I test them side by side and write down what each one costs.
 
@@ -134,7 +140,24 @@ There's usually more than one way to build it, and the popular one isn't always 
 
 </details>
 
-### I fit AI into the work people already do
+### 4. I build AI that acts on its own, and knows where to stop
+
+An AI that takes steps by itself needs a clear job, a limit on what it can spend, and someone checking its work. I build all three.
+
+<details>
+<summary><b>See the 5 projects:</b> Upshift, Echelon, Candor, Shelfwise, Smokesignal</summary>
+
+- [**Upshift**](https://github.com/sathesfaction07/upshift): An AI agent updates old programs by itself. It can't touch the tests, and it can't say "done" while one fails. With it, 11 of 22 real programs were updated with no one's help. The standard tool alone managed 1.
+- [**Echelon**](https://github.com/sathesfaction07/echelon): A team of AI agents that works like a company: managers split up the job and review what comes back, point by point, with evidence. Six pieces of software it built are there to read.
+- [**Candor**](https://github.com/sathesfaction07/candor): An assistant that would rather say "I don't know" than guess. It writes a precise question for an expert, saves the answer, and can use it when the question comes up again.
+- [**Shelfwise**](https://github.com/sathesfaction07/shelfwise): Four agents find products, read the reviews, compare prices and recommend one. Two of the four never use AI, because sums don't need it. That keeps a search to about half a cent.
+- [**Smokesignal**](https://github.com/sathesfaction07/smokesignal): Reads customer reviews for signs of danger, such as a battery catching fire, and emails an alert for the serious ones. Costs under half a cent a product, and stops at a daily spending limit.
+
+**Worked with:** Google ADK · LangGraph · Claude and Amazon Nova on AWS Bedrock
+
+</details>
+
+### 5. I fit AI into the work people already do
 
 An AI model is only one part. It has to be fed the right data, cost a sensible amount, and hand its answer to a person in a form they can use.
 
@@ -150,7 +173,7 @@ An AI model is only one part. It has to be fed the right data, cost a sensible a
 
 </details>
 
-### I take repetitive work off people's hands
+### 6. I take repetitive work off people's hands
 
 If someone does it five hundred times a day, a program should do it, pick up where it left off after a crash, and leave people the few that need judgement.
 
@@ -166,24 +189,7 @@ If someone does it five hundred times a day, a program should do it, pick up whe
 
 </details>
 
-### I keep things running, and notice when they aren't
-
-My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The demo at the top of this page is live.
-
-<details>
-<summary><b>See the 5 projects:</b> Switchyard, Ballast, Plimsoll, Preflight, Vintage</summary>
-
-- [**Switchyard**](https://github.com/sathesfaction07/switchyard): Runs many jobs at once without knocking over the service they depend on. When that service struggles, it holds back, then sends one test request before letting the rest through.
-- [**Ballast**](https://github.com/sathesfaction07/ballast): A large download that slows itself down when memory runs low, and stops cleanly before the disk fills. It saves its place, so a stopped job carries on where it left off.
-- [**Plimsoll**](https://github.com/sathesfaction07/plimsoll): A quiet alarm can mean all is well, or that it has got used to the problem. One clever detector stayed silent for 21 periods in a row while the problem continued. This says which kind of quiet it is.
-- [**Preflight**](https://github.com/sathesfaction07/preflight): Says how sure you can be that a program will start, before you start it. It also finds the broken ones that an ordinary list quietly leaves out.
-- [**Vintage**](https://github.com/sathesfaction07/vintage): Shows how old the information on your screen could be. In its test, old copies made a product seem to change status twice when it hadn't. This raised no such false alarms.
-
-**Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS
-
-</details>
-
-### I get the details right
+### 7. I get the details right
 
 Names, dates, time zones, two people saving at once. Small things that go wrong without an error message, and end up in someone's report.
 
@@ -203,22 +209,19 @@ Names, dates, time zones, two people saving at once. Small things that go wrong 
 
 </details>
 
-### I ask whether it's the right thing to build, and when it's ready
+### 8. I keep things running, and notice when they aren't
 
-Several of my projects began with a written request, and testing showed that the request itself was wrong. Finding that out early is the cheapest fix there is.
+My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The demo at the top of this page is live.
 
 <details>
-<summary><b>See the 8 projects:</b> Holdout, Afterhours, Deadletter, Litmus, Mirage, AsOf, Plumbline, Errorbar</summary>
+<summary><b>See the 5 projects:</b> Switchyard, Ballast, Plimsoll, Preflight, Vintage</summary>
 
-- [**Holdout**](https://github.com/sathesfaction07/holdout): Should the new version replace the old one? The rules were set before the test. Of three new versions, one was good enough: 94% right, up from 74%. The other two were turned down.
-- [**Afterhours**](https://github.com/sathesfaction07/afterhours): Promise a reply in one working hour instead of eight, and the longest wait drops only from 72 hours to 65. The weekend is the problem, not the promise.
-- [**Deadletter**](https://github.com/sathesfaction07/deadletter): After a product recall, the request was to use bounced emails to see who wasn't told. In the test, only 2 of 26 outcomes could be known by the deadline. No bounce doesn't mean the message was seen.
-- [**Litmus**](https://github.com/sathesfaction07/litmus): Before asking an AI to follow a policy, check the policy. A sample one had 15 problems, including two rules that give opposite answers for the same product.
-- [**Mirage**](https://github.com/sathesfaction07/mirage): Staff kept asking about returns, so the request was to suggest a new guide. One already existed. A longer one would only have been harder to search.
-- [**AsOf**](https://github.com/sathesfaction07/asof): Was this product allowed under the rules on that date? Rules change, so it keeps a record that can be replayed. In 3,288 checks, it never passed a product that nobody had checked.
-- [**Plumbline**](https://github.com/sathesfaction07/plumbline): How much can you let an AI decide alone? One that claimed 95% confidence was right 83% of the time. This looks for the point where its answers are safe to accept unchecked. In that test there wasn't one, and it said so.
-- [**Errorbar**](https://github.com/sathesfaction07/errorbar): Is the new AI version better, or just lucky? It refuses to show a score without its margin of error. Still being built.
+- [**Switchyard**](https://github.com/sathesfaction07/switchyard): Runs many jobs at once without knocking over the service they depend on. When that service struggles, it holds back, then sends one test request before letting the rest through.
+- [**Ballast**](https://github.com/sathesfaction07/ballast): A large download that slows itself down when memory runs low, and stops cleanly before the disk fills. It saves its place, so a stopped job carries on where it left off.
+- [**Plimsoll**](https://github.com/sathesfaction07/plimsoll): Warns when a number has really changed. The plan was to replace a simple limit with clever statistics. In testing, the simple limit won by five to one, so that's what it recommends.
+- [**Preflight**](https://github.com/sathesfaction07/preflight): Says how sure you can be that a program will start, before you start it. It also finds the broken ones that an ordinary list quietly leaves out.
+- [**Vintage**](https://github.com/sathesfaction07/vintage): Shows how old the information on your screen could be. In its test, old copies made a product seem to change status twice when it hadn't. This raised no such false alarms.
 
-**Worked with:** Success measures set in advance · fair testing · go or no-go decisions · plain-language reporting
+**Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS
 
 </details>

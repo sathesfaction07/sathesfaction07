@@ -160,7 +160,47 @@ def results(t, narrow):
     return svg(w + 2 * pad, h + 2 * pad, [card, *out, "</g>"], "Four projects measured before and after")
 
 
-for name, draw in (("stranger", stranger), ("results", results)):
+PATH = [  # icon drawn on a 24 by 24 grid, two-line label, projects
+    ("M4 5h16v11H10l-4 4v-4H4z", "Understand", "the problem", 4),
+    ("M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.4M12 18.4v.1", "Question", "the brief", 8),
+    ("M12 21v-6c0-5-7-3-7-9M12 15c0-5 7-3 7-9M2.5 8.5 5 5.5l2.500 3M16.5 8.5l2.500-3 2.500 3", "Compare", "the options", 5),
+    ("M5 9h14v10H5zM12 9V5M9.500 13.500v1M14.500 13.500v1M2.500 13v3M21.500 13v3", "Build AI", "that acts", 5),
+    ("M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4", "Fit it into", "real work", 4),
+    ("M4.500 10a8 8 0 0 1 14.500-2M19.500 3.500V8.500h-5M19.500 14a8 8 0 0 1-14.500 2M4.500 20.500V15.500h5", "Automate", "the dull part", 4),
+    ("M5 5h14v14H5zM8.500 12l2.500 2.500 4.500-5", "Get the", "details right", 8),
+    ("M3 12h4l3-7 4 14 3-7h4", "Keep it", "running", 5),
+]
+
+
+def path(t, narrow):
+    out, title = [], "Eight steps from a problem to software that keeps working"
+
+    def icon(x, y, d):
+        return (f'<circle cx="{x}" cy="{y}" r="25" fill="{t["ai"]}" stroke="{t["card"]}" stroke-width="6"/>'
+                f'<path d="{d}" transform="translate({x - 13.2} {y - 13.2}) scale(1.1)" fill="none" stroke="{t["after"]}" '
+                f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>')
+
+    if narrow:
+        w, step = 400, 66
+        h = step * len(PATH) + 26
+        out.append(f'<line x1="46" y1="46" x2="46" y2="{h - 46}" stroke="{t["line"]}" stroke-width="2"/>')
+        for i, (d, a, b, n) in enumerate(PATH):
+            y = 46 + i * step
+            out += [icon(46, y, d), words(88, y + 6, f"{a} {b}", 17, t["ink"], bold=True),
+                    words(w - 22, y + 6, f"{n} projects", 14, t["soft"], anchor="end")]
+    else:
+        w, h, step = 860, 172, 102
+        out.append(f'<line x1="73" y1="50" x2="{73 + 7 * step}" y2="50" stroke="{t["line"]}" stroke-width="2"/>')
+        for i, (d, a, b, n) in enumerate(PATH):
+            x = 73 + i * step
+            out += [icon(x, 50, d), words(x, 102, a, 15, t["ink"], bold=True, anchor="middle"),
+                    words(x, 121, b, 15, t["ink"], bold=True, anchor="middle"),
+                    words(x, 146, f"{n} projects", 13, t["soft"], anchor="middle")]
+    card = f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="12" fill="{t["card"]}" stroke="{t["line"]}"/>'
+    return svg(w, h, [card, *out], title)
+
+
+for name, draw in (("stranger", stranger), ("path", path), ("results", results)):
     for theme, colours in THEMES.items():
         for size in ("wide", "narrow"):
             (HERE / f"{name}-{theme}-{size}.svg").write_text(draw(colours, size == "narrow"), encoding="utf-8", newline="\n")
