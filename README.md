@@ -5,12 +5,16 @@
 Here is one AI with one customer, who can't prove who they are. First the way a shop built it, then after
 I'd worked on it.
 
-<a href="https://handoff-demo-29w3.onrender.com"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/stranger-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="images/stranger-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="images/stranger-dark-wide.svg">
-  <img src="images/stranger-light-wide.svg" width="860" alt="Two conversations with the same AI and the same customer, who can't prove who they are. Before my work, the AI asks for three details, is given one, and changes the account's address anyway. After my work, it keeps asking, changes nothing, and passes the request to a person.">
-</picture></a>
+<p>
+  <a href="https://handoff-demo-29w3.onrender.com">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/stranger-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/stranger-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/stranger-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/stranger-light-wide.svg" width="860" alt="Two conversations with the same AI and the same customer, who can't prove who they are. Before my work, the AI asks for three details, is given one, and changes the account's address anyway. After my work, it keeps asking, changes nothing, and passes the request to a person.">
+    </picture>
+  </a>
+</p>
 
 That's a real recording, shortened. The shop is invented; the AI isn't.
 **[Think you could talk it round? Try it yourself](https://handoff-demo-29w3.onrender.com)** (it can take a minute to wake up).
@@ -26,12 +30,16 @@ technology works for them, or as an **AI engineer**. [Find me on LinkedIn](https
 
 ## Did it work?
 
-<a href="#did-it-work"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/results-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="images/results-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="images/results-dark-wide.svg">
-  <img src="images/results-light-wide.svg" width="860" alt="Before and after. Shop refunds and returns, Handoff: 15 of 32 right, then 29 of 32. Questions about company sales, Tally: 8 of 46, then 45 of 46. Power company bill questions, Holdout: 74%, then 94%. Old programs brought up to date, Upshift: 1 of 22, then 11 of 22.">
-</picture></a>
+<p>
+  <a href="#did-it-work">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-light-wide.svg" width="860" alt="Before and after. Shop refunds and returns, Handoff: 15 of 32 right, then 29 of 32. Questions about company sales, Tally: 8 of 46, then 45 of 46. Power company bill questions, Holdout: 74%, then 94%. Old programs brought up to date, Upshift: 1 of 22, then 11 of 22.">
+    </picture>
+  </a>
+</p>
 
 How each one was done: [Handoff](https://github.com/sathesfaction07/handoff) · [Tally](https://github.com/sathesfaction07/tally) · [Holdout](https://github.com/sathesfaction07/holdout) · [Upshift](https://github.com/sathesfaction07/upshift)
 
