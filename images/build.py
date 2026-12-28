@@ -120,7 +120,7 @@ ROWS = [
     ("Shop refunds and returns", "Handoff", 15, 32, 29, "15 of 32", "29 of 32"),
     ("Questions about company sales", "Tally", 8, 46, 45, "8 of 46", "45 of 46"),
     ("Power company bill questions", "Holdout", 74, 100, 94, "74%", "94%"),
-    ("Old programs brought up to date", "Upshift", 1, 22, 11, "1 of 22", "11 of 22"),
+    ("Right page found, asked in plain words", "Clearance", 36, 100, 88, "36%", "88%"),
 ]
 
 
@@ -162,11 +162,11 @@ def results(t, narrow):
 
 PATH = [  # icon drawn on a 24 by 24 grid, two-line label, projects
     ("M4 5h16v11H10l-4 4v-4H4z", "Understand", "the problem", 4),
-    ("M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.4M12 18.4v.1", "Question", "the brief", 8),
+    ("M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.4M12 18.4v.1", "Question", "the brief", 6),
     ("M12 21v-6c0-5-7-3-7-9M12 15c0-5 7-3 7-9M2.5 8.5 5 5.5l2.500 3M16.5 8.5l2.500-3 2.500 3", "Compare", "the options", 5),
     ("M5 9h14v10H5zM12 9V5M9.500 13.500v1M14.500 13.500v1M2.500 13v3M21.500 13v3", "Build AI", "that acts", 5),
-    ("M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4", "Fit it into", "real work", 4),
-    ("M4.500 10a8 8 0 0 1 14.500-2M19.500 3.500V8.500h-5M19.500 14a8 8 0 0 1-14.500 2M4.500 20.500V15.500h5", "Automate", "the dull part", 4),
+    ("M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4", "Fit it into", "real work", 5),
+    ("M4.500 10a8 8 0 0 1 14.500-2M19.500 3.500V8.500h-5M19.500 14a8 8 0 0 1-14.500 2M4.500 20.500V15.500h5", "Automate", "the dull part", 5),
     ("M5 5h14v14H5zM8.500 12l2.500 2.500 4.500-5", "Get the", "details right", 8),
     ("M3 12h4l3-7 4 14 3-7h4", "Keep it", "running", 5),
 ]
@@ -200,32 +200,34 @@ def path(t, narrow):
     return svg(w, h, [card, *out], title)
 
 
-CARDS = [  # title, what I do about it, the figure, what the figure means; icons and order come from PATH
+CARDS = [  # title, what I do about it, the measured result, what it means; icons and order come from PATH
     ("I start with the customer's problem, not the technology",
      "What a team asks for and what it needs are often two different things, so I find out before I build.",
-     "0 forms lost", "A team asked for AI to read claim forms. It needed to stop losing them."),
-    ("I ask if it's worth building",
-     "The right answer to the wrong question is still a waste of money. So is launching before it's ready.",
-     "72 → 65 hours", "The longest wait, before and after a promise of much faster replies."),
+     "11,908 → 0", "Documents given up on when 40,000 arrived in an hour, twice what the system could handle."),
+    ("I ask if it's worth building, and if it's ready",
+     "The right answer to the wrong question is still a waste of money. So is launching too soon.",
+     "2 of 3 stopped", "New AI versions turned down before launch. One scored 91%. Read properly, it was 69%."),
     ("I compare the options before choosing one",
      "The popular design gets picked, and its price shows up later. I try them side by side first.",
-     "116 → 0", "Searches with results missing, out of 198, after changing the design."),
+     "29 → 0", "Wrong figures given as the answer, in 46 questions about company sales."),
     ("I build AI that acts on its own, and knows where to stop",
      "It can be wrong quickly, and sound sure about it. So it gets a clear job, firm limits and checks.",
-     "From ½ cent", "For a product search, because two of its four agents don't use AI."),
-    ("I fit AI into how people work",
-     "Good AI goes unused when it gets in people's way. It should show its reasons and let them decide.",
-     "8 languages", "One checker reads product listings in all of them, and gives a person its reasons."),
+     "70% less AI", "Used per conversation, while handling almost twice as many customers correctly."),
+    ("I fit AI into the systems a business already has",
+     "The old system usually can't be changed, and its weak spots are real. So the protection goes around it.",
+     "16 of 16", "Attacks stopped when AI was let into a 15-year-old system. All 5 normal tasks still worked."),
     ("I automate the repetitive work",
-     "Skilled people shouldn't spend their days clicking and copying. They should get the few that need thought.",
-     "40+ hours", "Of clicking to check 500 product pages, now done by a program."),
+     "People shouldn't spend their days on work a program can do. They should get the cases that need thought.",
+     "1 → 11 of 22", "Old programs updated with no one's help: the standard tool alone, then with what I built."),
     ("I get the details right",
      "Small errors give no warning. They turn up later, in someone's report.",
-     "39 → 0", "Dates read wrongly, by setting the unclear ones aside for a person."),
+     "17 → 0", "Notes lost without warning, out of 24, when eight people typed at once."),
     ("I keep things running, and notice when they aren't",
-     "Things break after launch day, often in silence. Even the alarm can be wrong.",
-     "21 in a row", "Times a clever alarm stayed silent while the problem went on."),
+     "Things break after launch day, often in silence. An alarm nobody trusts is no better.",
+     "69 → 13", "False alarms, while catching five times as much of the real trouble."),
 ]
+
+PROVED_BY = ["Intake", "Holdout", "Tally", "Handoff", "Turnstile", "Upshift", "Docket", "Plimsoll"]
 
 
 def card(x, y, w, h, i, t):
@@ -246,6 +248,7 @@ def card(x, y, w, h, i, t):
     need = cy - y + 20 + 24 + 20 * len(low) + 4
     fy = y + (h or need) - 20 * len(low) - 20  # the figure sits at the foot, level across a row
     out.append(words(x + 22, fy, figure, 24, t["after"], bold=True))
+    out.append(words(x + w - 22, fy, PROVED_BY[i], 14, t["soft"], anchor="end"))
     for n, line in enumerate(low):
         out.append(words(x + 22, fy + 23 + 20 * n, line, 14, t["soft"]))
     return out if h else need
