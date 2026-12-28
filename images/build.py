@@ -162,12 +162,12 @@ def results(t, narrow):
 
 
 PATH = [  # icon drawn on a 24 by 24 grid, two-line label, projects
-    ("M4 5h16v11H10l-4 4v-4H4z", "Understand", "the problem", 4),
-    ("M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.4M12 18.4v.1", "Question", "the brief", 6),
+    ("M4 5h16v11H10l-4 4v-4H4z", "Understand", "the problem", 3),
+    ("M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.4M12 18.4v.1", "Question", "the brief", 8),
     ("M12 21v-6c0-5-7-3-7-9M12 15c0-5 7-3 7-9M2.5 8.5 5 5.5l2.500 3M16.5 8.5l2.500-3 2.500 3", "Compare", "the options", 5),
     ("M5 9h14v10H5zM12 9V5M9.500 13.500v1M14.500 13.500v1M2.500 13v3M21.500 13v3", "Build AI", "that acts", 5),
     ("M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4", "Fit it into", "real work", 5),
-    ("M4.500 10a8 8 0 0 1 14.500-2M19.500 3.500V8.500h-5M19.500 14a8 8 0 0 1-14.500 2M4.500 20.500V15.500h5", "Automate", "the dull part", 5),
+    ("M4.500 10a8 8 0 0 1 14.500-2M19.500 3.500V8.500h-5M19.500 14a8 8 0 0 1-14.500 2M4.500 20.500V15.500h5", "Automate", "the dull part", 4),
     ("M5 5h14v14H5zM8.500 12l2.500 2.500 4.500-5", "Get the", "details right", 8),
     ("M3 12h4l3-7 4 14 3-7h4", "Keep it", "running", 5),
 ]
@@ -213,13 +213,13 @@ CARDS = [  # title, what I do about it, the measured result, what it means; icon
      "29 → 0", "Wrong figures given as the answer, in 46 questions about company sales."),
     ("I build AI that acts on its own, and knows where to stop",
      "It can be wrong quickly, and sound sure about it. So it gets a clear job, firm limits and checks.",
-     "70% less AI", "Used per conversation, while handling almost twice as many customers correctly."),
+     "1 → 11 of 22", "Old programs updated with no one's help: the standard tool alone, then with what I built."),
     ("I fit AI into the systems a business already has",
      "The old system usually can't be changed, and its weak spots are real. So the protection goes around it.",
      "16 of 16", "Attacks stopped when AI was let into a 15-year-old system. All 5 normal tasks still worked."),
     ("I automate the repetitive work",
      "People shouldn't spend their days on work a program can do. They should get the cases that need thought.",
-     "1 → 11 of 22", "Old programs updated with no one's help: the standard tool alone, then with what I built."),
+     "0 of 84 wrong", "Item codes collected from emails, web pages and files, with 26 lookalikes thrown out."),
     ("I get the details right",
      "Small errors give no warning. They turn up later, in someone's report.",
      "17 → 0", "Notes lost without warning, out of 24, when eight people typed at once."),
@@ -228,7 +228,7 @@ CARDS = [  # title, what I do about it, the measured result, what it means; icon
      "69 → 13", "False alarms, while catching five times as much of the real trouble."),
 ]
 
-PROVED_BY = ["Intake", "Holdout", "Tally", "Handoff", "Turnstile", "Upshift", "Docket", "Plimsoll"]
+PROVED_BY = ["Intake", "Holdout", "Tally", "Upshift", "Turnstile", "Headcount", "Docket", "Plimsoll"]
 
 
 GROUPS = json.loads((HERE / "projects.json").read_text(encoding="utf-8"))

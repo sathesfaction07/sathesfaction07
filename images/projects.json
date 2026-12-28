@@ -2,6 +2,11 @@
  {
   "projects": [
    {
+    "name": "Handoff",
+    "link": "https://github.com/sathesfaction07/handoff",
+    "about": "A shop's assistant paid refunds it shouldn't, and the shop's order system couldn't be changed. I put a checkpoint between the two, so a refund that breaks the rules can't happen, whatever the AI decides."
+   },
+   {
     "name": "Intake",
     "link": "https://github.com/sathesfaction07/intake",
     "about": "An insurance team asked for AI to read claim forms. What it needed was to stop losing them. So every form is tracked from arrival to decision, and unclear ones go to staff with the details filled in."
@@ -10,16 +15,6 @@
     "name": "Blueprint",
     "link": "https://github.com/sathesfaction07/blueprint",
     "about": "Each new assistant was being built from nothing. Now one file describes what it may do and for whom, and the kit produces the assistant, its safety checks and a handover guide."
-   },
-   {
-    "name": "Deadletter",
-    "link": "https://github.com/sathesfaction07/deadletter",
-    "about": "After a product recall, the request was to use bounced emails to see who wasn't told. In the test, only 2 of 26 outcomes could be known by the deadline. No bounce doesn't mean the message was seen."
-   },
-   {
-    "name": "Mirage",
-    "link": "https://github.com/sathesfaction07/mirage",
-    "about": "Staff kept asking about returns, so the request was to suggest a new guide. One already existed. A longer one would only have been harder to search."
    }
   ],
   "after": "**Worked with:** Google ADK · Gemini · Cloud Run · Pub/Sub"
@@ -35,6 +30,16 @@
     "name": "Afterhours",
     "link": "https://github.com/sathesfaction07/afterhours",
     "about": "Promise a reply in one working hour instead of eight, and the longest wait drops only from 72 hours to 65. The weekend is the problem, not the promise."
+   },
+   {
+    "name": "Deadletter",
+    "link": "https://github.com/sathesfaction07/deadletter",
+    "about": "After a product recall, the request was to use bounced emails to see who wasn't told. In the test, only 2 of 26 outcomes could be known by the deadline. No bounce doesn't mean the message was seen."
+   },
+   {
+    "name": "Mirage",
+    "link": "https://github.com/sathesfaction07/mirage",
+    "about": "Staff kept asking about returns, so the request was to suggest a new guide. One already existed. A longer one would only have been harder to search."
    },
    {
     "name": "Litmus",
@@ -92,9 +97,9 @@
  {
   "projects": [
    {
-    "name": "Handoff",
-    "link": "https://github.com/sathesfaction07/handoff",
-    "about": "A shop's assistant paid refunds it shouldn't, and the shop's order system couldn't be changed. I put a checkpoint between the two, so a refund that breaks the rules can't happen, whatever the AI decides."
+    "name": "Upshift",
+    "link": "https://github.com/sathesfaction07/upshift",
+    "about": "An AI agent updates old programs by itself. It can't touch the tests, and it can't say \"done\" while one fails. With it, 11 of 22 real programs were updated with no one's help. The standard tool alone managed 1."
    },
    {
     "name": "Echelon",
@@ -152,9 +157,9 @@
  {
   "projects": [
    {
-    "name": "Upshift",
-    "link": "https://github.com/sathesfaction07/upshift",
-    "about": "An AI agent updates old programs by itself. It can't touch the tests, and it can't say \"done\" while one fails. With it, 11 of 22 real programs were updated with no one's help. The standard tool alone managed 1."
+    "name": "Headcount",
+    "link": "https://github.com/sathesfaction07/headcount",
+    "about": "Collects item codes from emails, web pages and files. It found 84 of 90, rejected 26 lookalikes, and worked out that the missing six were on a page that never arrived."
    },
    {
     "name": "Twinlane",
@@ -167,17 +172,12 @@
     "about": "Collects search results for many products and regions at once, a job estimated to drop from two hours to about 20 minutes. It remembers when each product first appeared. Tested on sample pages, not a live site."
    },
    {
-    "name": "Headcount",
-    "link": "https://github.com/sathesfaction07/headcount",
-    "about": "Collects item codes from emails, web pages and files. It found 84 of 90, rejected 26 lookalikes, and worked out that the missing six were on a page that never arrived."
-   },
-   {
     "name": "Inkgate",
     "link": "https://github.com/sathesfaction07/inkgate",
     "about": "Writes standard letters and checks each one before it goes out. My first version gave a letter starting \"Hello {merchant_name}\" 80 out of 100 and let it pass. Now one such fault stops the letter, whatever the score."
    }
   ],
-  "after": "**Worked with:** Google ADK · Python · Playwright · DynamoDB · Excel and CSV reports"
+  "after": "**Worked with:** Python · Playwright · DynamoDB · Excel and CSV reports"
  },
  {
   "projects": [
