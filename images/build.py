@@ -5,6 +5,7 @@ The words in the conversations are quoted from Handoff's recordings
 (handoff/src/handoff/demo_page/recordings.json, "The stranger"), shortened where marked with an ellipsis.
 """
 
+import json
 from html import escape
 from pathlib import Path
 
@@ -230,49 +231,95 @@ CARDS = [  # title, what I do about it, the measured result, what it means; icon
 PROVED_BY = ["Intake", "Holdout", "Tally", "Handoff", "Turnstile", "Upshift", "Docket", "Plimsoll"]
 
 
-def card(x, y, w, h, i, t):
-    """One card. With h None, only measures: returns the height it needs."""
-    title, body, figure, meaning = CARDS[i]
-    out = [f'<rect x="{x + .5}" y="{y + .5}" width="{w - 1}" height="{(h or 1) - 1}" rx="12" fill="{t["card"]}" stroke="{t["line"]}"/>',
-           f'<circle cx="{x + 42}" cy="{y + 42}" r="22" fill="{t["ai"]}"/>',
-           f'<path d="{PATH[i][0]}" transform="translate({x + 28.8} {y + 28.8}) scale(1.1)" fill="none" stroke="{t["after"]}" '
-           f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>']
-    lines = wrap(title, 17, w - 100, bold=True)
-    for n, line in enumerate(lines):
-        out.append(words(x + 78, y + (48 if len(lines) == 1 else 37) + 22 * n, line, 17, t["ink"], bold=True))
-    cy = y + 94
-    for line in wrap(body, 15, w - 44):
-        out.append(words(x + 22, cy, line, 15, t["ink"]))
-        cy += 22
-    low = wrap(meaning, 14, w - 44)
-    need = cy - y + 20 + 24 + 20 * len(low) + 4
-    fy = y + (h or need) - 20 * len(low) - 20  # the figure sits at the foot, level across a row
-    out.append(words(x + 22, fy, figure, 24, t["after"], bold=True))
-    out.append(words(x + w - 22, fy, PROVED_BY[i], 14, t["soft"], anchor="end"))
-    for n, line in enumerate(low):
-        out.append(words(x + 22, fy + 23 + 20 * n, line, 14, t["soft"]))
-    return out if h else need
+GROUPS = json.loads((HERE / "projects.json").read_text(encoding="utf-8"))
 
 
-def cards(first):
+def box(x, y, w, h, t):
+    return (f'<rect x="{x + .5}" y="{y + .5}" width="{w - 1}" height="{h - 1:.0f}" rx="12" '
+            f'fill="{t["card"]}" stroke="{t["line"]}"/>')
+
+
+def chips(x, y, limit, names, t):
+    """Project names as small labels. Returns the drawing and the height used."""
+    out, cx, cy = [], x, y
+    for name in names:
+        w = width(name, 13) + 20
+        if cx > x and cx + w > x + limit:
+            cx, cy = x, cy + 32
+        out += [f'<rect x="{cx:.1f}" y="{cy}" width="{w:.1f}" height="25" rx="12.5" fill="{t["ai"]}"/>',
+                words(cx + w / 2, cy + 17, name, 13, t["ink"], anchor="middle")]
+        cx += w + 7
+    return out, cy + 25 - y
+
+
+def group(i):
+    """One kind of work: click it on the page and its projects open below."""
     def draw(t, narrow):
-        pair, top = (first, first + 1), 16 if first else 0  # space above, so lists stay with the cards over them
+        title, body, figure, meaning = CARDS[i]
+        names = [p["name"] for p in GROUPS[i]["projects"]]
+        icon = [f'<circle cx="42" cy="42" r="22" fill="{t["ai"]}"/>',
+                f'<path d="{PATH[i][0]}" transform="translate(28.8 28.8) scale(1.1)" fill="none" stroke="{t["after"]}" '
+                f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>']
+        out = []
+        w, left, room = (400, 22, 356) if narrow else (860, 80, 480)
+        head = wrap(title, 17, w - 100 if narrow else room, bold=True)
+        y = 48 if len(head) == 1 else 37
+        for line in head:
+            out.append(words(78 if narrow else left, y, line, 17, t["ink"], bold=True))
+            y += 22
+        y = max(y, 66) + 28 if narrow else y + 7
+        for line in wrap(body, 15, room):
+            out.append(words(left, y, line, 15, t["ink"]))
+            y += 22
+
+        def result(x, y, limit):
+            out.append(words(x, y, figure, 24, t["after"], bold=True))
+            out.append(words(x + limit, y, PROVED_BY[i], 14, t["soft"], anchor="end"))
+            for line in wrap(meaning, 14, limit):
+                y += 21
+                out.append(words(x, y, line, 14, t["soft"]))
+            return y
+
         if narrow:
-            w, gap, out, y = 400, 14, [], top
-            for i in pair:
-                h = card(0, 0, w, None, i, t)
-                out += card(0, y, w, h, i, t)
-                y += h + gap
-            return svg(w, y - gap, out, " / ".join(CARDS[i][0] for i in pair))
-        w = 422
-        h = max(card(0, 0, w, None, i, t) for i in pair)
-        return svg(860, h + top, card(0, top, w, h, pair[0], t) + card(438, top, w, h, pair[1], t), " / ".join(CARDS[i][0] for i in pair))
+            y = result(22, y + 20, 356) + 18
+        else:
+            low = result(606, 48, 232)
+            out.append(f'<line x1="583" y1="24" x2="583" y2="{max(low, y - 14)}" stroke="{t["line"]}"/>')
+            y = max(low + 8, y) + 4
+        drawn, used = chips(left, y, w - left - 22, names, t)
+        h = y + used + 20
+        return svg(w, h, [box(0, 0, w, h, t), *icon, *out, *drawn], title)
     return draw
 
 
+def project(item, t, h=None):
+    """One project's card. With h None, only measures."""
+    lines = wrap(item["about"], 15, 408 - 44)
+    need = 62 + 22 * len(lines)
+    if h is None:
+        return need
+    out = [box(0, 0, 408, h, t), words(22, 36, item["name"], 17, t["after"], bold=True),
+           f'<path d="M376 24h9v9M385 24l-11 11" fill="none" stroke="{t["soft"]}" stroke-width="1.8" stroke-linecap="round"/>']
+    out += [words(22, 64 + 22 * n, line, 15, t["ink"]) for n, line in enumerate(lines)]
+    return svg(408, h, out, f'{item["name"]}: {item["about"]}')
+
+
+def save(path, text):
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
 for name, draw in (("stranger", stranger), ("path", path), ("results", results),
-                   *((f"cards-{n + 1}", cards(2 * n)) for n in range(4))):
+                   *((f"group-{i + 1}", group(i)) for i in range(8))):
     for theme, colours in THEMES.items():
         for size in ("wide", "narrow"):
-            (HERE / f"{name}-{theme}-{size}.svg").write_text(draw(colours, size == "narrow"), encoding="utf-8", newline="\n")
-print("drew", len(list(HERE.glob("*.svg"))), "pictures")
+            save(HERE / f"{name}-{theme}-{size}.svg", draw(colours, size == "narrow"))
+
+(HERE / "projects").mkdir(exist_ok=True)
+for each in GROUPS:
+    items = each["projects"]
+    for n, item in enumerate(items):
+        pair = items[n - n % 2:n - n % 2 + 2]  # cards side by side get the same height
+        tall = max(project(p, THEMES["light"]) for p in pair)
+        for theme, colours in THEMES.items():
+            save(HERE / "projects" / f'{item["name"].lower()}-{theme}.svg', project(item, colours, tall))
+print("drew", len(list(HERE.rglob("*.svg"))), "pictures")
