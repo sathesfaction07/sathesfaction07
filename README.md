@@ -58,7 +58,9 @@ invented; the AI isn't. **[Think you could talk it round? Try it yourself](https
 These are the same eight steps, shown through 43 projects. Each project sits where its hardest part was, and the figure on
 each card was measured in a test. Click a card to open its projects.
 
-### Putting AI to work
+### AI projects (18)
+
+Finding out what's needed, building AI that acts, choosing the design, and fitting it into a real business.
 
 <details>
 <summary><a name="step-1"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-1-dark-narrow.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-1-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-1-dark-wide.svg"><img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-1-light-wide.svg" width="94%" align="middle" alt="I start with the customer&#x27;s problem, not the technology. What a team asks for and what it needs are often two different things, so I find out before I build. Intake, 11,908 → 0: documents given up on when 40,000 arrived in an hour, twice what the system could handle. Open for the projects: Handoff, Intake, Blueprint."></picture></a></summary>
@@ -114,7 +116,9 @@ each card was measured in a test. Click a card to open its projects.
 
 </details>
 
-### Making it something people can rely on
+### Product, automation, software and reliability projects (25)
+
+Deciding what's worth building, taking over repetitive work, getting the details right, and keeping it all running.
 
 <details>
 <summary><a name="step-2"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-2-dark-narrow.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-2-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-2-dark-wide.svg"><img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/group-2-light-wide.svg" width="94%" align="middle" alt="I ask if it&#x27;s worth building, and if it&#x27;s ready. The right answer to the wrong question is still a waste of money. So is launching too soon. Holdout, 2 of 3 stopped: new AI versions turned down before launch. One scored 91%. Read properly, it was 69%. Open for the projects: Holdout, Afterhours, Deadletter, Mirage, Litmus, AsOf, Plumbline, Errorbar."></picture></a></summary>
