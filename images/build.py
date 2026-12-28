@@ -288,7 +288,7 @@ def group(i):
             y = max(low + 8, y) + 4
         drawn, used = chips(left, y, w - left - 22, names, t)
         h = y + used + 20
-        return svg(w, h, [box(0, 0, w, h, t), *icon, *out, *drawn], title)
+        return svg(w, h + 10, [box(0, 0, w, h, t), *icon, *out, *drawn], title)  # 10 clear, so opened cards don't touch
     return draw
 
 
