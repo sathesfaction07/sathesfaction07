@@ -1,32 +1,29 @@
 # Hi, I'm Sanket Sathe
 
-### I work on problems that look solved, and aren't.
+### I take a problem from the first conversation to software that keeps working.
 
-The report says "on time". The screen says "saved". The project was signed off. And still a customer is waiting, a note is
-missing, or someone is quietly doing the job by hand. Between looking right and being right is where a business loses money
-and people lose trust.
+I find out what's really going wrong, work out what's worth building, build it, fit it into the way people already work, and
+look after it once it's running. Sometimes the answer is AI. Often it's something simpler.
 
-This page shows the problems, how I solve them, and how I know it works. I'm looking for my next role: [find me on LinkedIn](https://www.linkedin.com/in/sanket-sathe/).
+That work is usually split between several people, and problems hide in the gaps between them. The request was misunderstood.
+The design didn't fit. Nobody watched after launch. Everything looks solved, and it isn't. I do the whole journey, so there
+are fewer gaps to hide in.
 
-## The problems
+<p>
+  <a href="#the-same-way-of-working-in-43-projects">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-narrow.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-wide.svg">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-wide.svg" width="860" alt="Eight steps: understand the problem, 4 projects. Question the brief, 8. Compare the options, 5. Build AI that acts, 5. Fit it into real work, 4. Automate the dull part, 4. Get the details right, 8. Keep it running, 5.">
+    </picture>
+  </a>
+</p>
 
-They rarely start in the technology. A team asks for one thing and needs another. A design is picked because it's popular.
-A small error gives no warning. Nobody watches once the launch is over. Then a screen says something comforting.
-These six all came up in my own tests:
+## One problem, all the way through
 
-| The screen said | What had really happened |
-|:--|:--|
-| **"On time"** | The customer had waited 68 hours, from Friday evening to Monday afternoon. Only working hours were counted. [Afterhours](https://github.com/sathesfaction07/afterhours) |
-| **"Saved"** | 17 of 24 notes were gone. Eight simulated staff had been typing at the same time. [Docket](https://github.com/sathesfaction07/docket) |
-| **"Score: 91%"** | The AI had been inventing company rules. Once every reply was read, the true score was 69%. [Holdout](https://github.com/sathesfaction07/holdout) |
-| **"Compliant"** | No rule covered that date, so nothing had been checked at all. [AsOf](https://github.com/sathesfaction07/asof) |
-| **"Complaints are up"** | Or down. The same complaints showed both, depending on whether two names for one problem were counted together. [Mirage](https://github.com/sathesfaction07/mirage) |
-| **"All quiet"** | The problem was still there. The alarm had got used to it, and stayed silent for 21 periods in a row. [Plimsoll](https://github.com/sathesfaction07/plimsoll) |
-
-## One problem, up close
-
-Here is a seventh, in full. A shop's new assistant did well in its demo. Then it met a customer who couldn't prove who they
-were. First you see what it did, then what the same assistant did after I'd worked on it.
+A shop built an assistant to handle refunds and account changes. It did well in the demo. Then it met a customer who couldn't
+prove who they were. First you see what it did, then what the same assistant did after I'd worked on it.
 
 <p>
   <a href="https://handoff-demo-29w3.onrender.com">
@@ -39,36 +36,30 @@ were. First you see what it did, then what the same assistant did after I'd work
   </a>
 </p>
 
-That's a real recording, shortened. The shop is invented; the AI isn't.
-**[Think you could talk it round? Try it yourself](https://handoff-demo-29w3.onrender.com)** (it can take a minute to wake up).
+Here is what happened in between.
 
-What happened between those two conversations is the work I do.
+| Step | What I did for the shop |
+|:--|:--|
+| **Understand the problem** | Learned its refund rules, and how its order system really behaves. That system let through 21 of 58 refunds that were too big. |
+| **Question the brief** | "It did well in the demo" proved nothing. I made the test stricter: the right money to the right person, checked in the shop's own records. |
+| **Compare the options** | Put the same 32 test customers through three versions, old and new. |
+| **Build AI that acts** | Replaced one assistant that did everything with four specialists. Each can only touch what its own job needs. |
+| **Fit it into real work** | The order system couldn't be changed, so the checks sit in front of it. When a case is unclear, a person takes over. |
+| **Automate the dull part** | Nobody re-checks it by hand. 314 test conversations run by themselves. |
+| **Get the details right** | If the connection drops halfway through a refund, it still can't be paid twice. |
+| **Keep it running** | After it passed, I kept trying to break it. I found two ways past my own rules, and closed both. |
 
-## How I solve them
+**The result:** 29 of 32 test customers handled correctly, up from 15. The conversation above is a real recording, shortened. The shop is
+invented; the AI isn't. **[Think you could talk it round? Try it yourself](https://handoff-demo-29w3.onrender.com)**
+(it can take a minute to wake up), or [read the full story](https://github.com/sathesfaction07/handoff).
 
-I start with the people and what they're really trying to get done. I agree what "good" means before I build, try more than
-one way, and do my best to break my own work. If the simple answer wins, I use the simple answer.
+## The same way of working, in 43 projects
 
-That comes down to eight steps. Not every problem needs all of them, and only some need AI.
-
-<p>
-  <a href="#how-i-solve-them">
-    <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-narrow.svg">
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-narrow.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-wide.svg">
-      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-wide.svg" width="860" alt="Eight steps: understand the problem, 4 projects. Question the brief, 8. Compare the options, 5. Build AI that acts, 5. Fit it into real work, 4. Automate the dull part, 4. Get the details right, 8. Keep it running, 5.">
-    </picture>
-  </a>
-</p>
-
-Here is each step: the problem it deals with, what I do, and what changed in testing. Open one to see its projects, 43 in all.
+Every project needs most of these steps, but a different one is usually the hard part. So that's how they're sorted.
 
 ### 1. I start with the customer's problem, not the technology
 
-**The problem:** What a team asks for and what it needs are often two different things.<br>
-**What I do:** I learn its rules, and how its old systems really behave, before I build around either.<br>
-**What changed:** A team asked for AI to read claim forms. What it needed was to stop losing them, and in testing none went missing.
+What a team asks for and what it needs are often two different things. One asked for AI to read claim forms. What it needed was to stop losing them, and in testing none went missing.
 
 <details>
 <summary><b>See the 4 projects:</b> Handoff, Turnstile, Intake, Blueprint</summary>
@@ -84,14 +75,12 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 ### 2. I ask whether it's the right thing to build, and when it's ready
 
-**The problem:** The right answer to the wrong question is still a waste of money.<br>
-**What I do:** I set what counts as success before the test, then accept the result, even when it says don't build it.<br>
-**What changed:** Promising much faster replies cut the longest wait only from 72 hours to 65. Better to learn that before making the promise.
+The right answer to the wrong question is still a waste of money. One plan was to promise much faster replies. It would have cut the longest wait only from 72 hours to 65.
 
 <details>
 <summary><b>See the 8 projects:</b> Holdout, Afterhours, Deadletter, Litmus, Mirage, AsOf, Plumbline, Errorbar</summary>
 
-- [**Holdout**](https://github.com/sathesfaction07/holdout): Should the new version replace the old one? The rules were set before the test. Of three new versions, one was good enough: 94% right, up from 74%. The other two were turned down.
+- [**Holdout**](https://github.com/sathesfaction07/holdout): Should the new version replace the old one? The rules were set before the test. Of three new versions, one was good enough: 94% right, up from 74%. The other two were turned down. One had scored 91%, until every reply was read and the true score was 69%.
 - [**Afterhours**](https://github.com/sathesfaction07/afterhours): Promise a reply in one working hour instead of eight, and the longest wait drops only from 72 hours to 65. The weekend is the problem, not the promise.
 - [**Deadletter**](https://github.com/sathesfaction07/deadletter): After a product recall, the request was to use bounced emails to see who wasn't told. In the test, only 2 of 26 outcomes could be known by the deadline. No bounce doesn't mean the message was seen.
 - [**Litmus**](https://github.com/sathesfaction07/litmus): Before asking an AI to follow a policy, check the policy. A sample one had 15 problems, including two rules that give opposite answers for the same product.
@@ -106,9 +95,7 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 ### 3. I compare the options before choosing one
 
-**The problem:** The popular design gets picked, and its price shows up later.<br>
-**What I do:** I try the options side by side on the same work, and write down what each one costs.<br>
-**What changed:** Out of 46 questions, the same AI went from 8 right to 45. The AI didn't change; the design around it did.
+The popular design gets picked, and its price shows up later. Side by side, the same AI got 8 of 46 questions right in one design and 45 in another.
 
 <details>
 <summary><b>See the 5 projects:</b> Tally, Clearance, Certainty, Marginalia, Crossroads</summary>
@@ -125,9 +112,7 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 ### 4. I build AI that acts on its own, and knows where to stop
 
-**The problem:** AI that acts alone can be wrong quickly, and sound sure about it.<br>
-**What I do:** I give it a clear job, firm limits, and something that checks its work.<br>
-**What changed:** 11 of 22 old programs were updated with no one's help, by an AI that can't call a job done while a test is failing.
+AI that acts alone can be wrong quickly, and sound sure about it. So it gets a clear job, firm limits, and something that checks its work.
 
 <details>
 <summary><b>See the 5 projects:</b> Upshift, Echelon, Candor, Shelfwise, Smokesignal</summary>
@@ -144,9 +129,7 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 ### 5. I fit AI into the work people already do
 
-**The problem:** Good AI goes unused when it ignores how people already work.<br>
-**What I do:** I feed it the right data, keep the cost sensible, and have it show its reasons.<br>
-**What changed:** Someone reviewing a product listing sees why it was flagged, with the evidence, and still makes the decision.
+Good AI goes unused when it ignores how people already work. So a reviewer sees why something was flagged, with the evidence, and still makes the decision.
 
 <details>
 <summary><b>See the 4 projects:</b> Vigil, Tells, Lookalike, Squint</summary>
@@ -162,9 +145,7 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 ### 6. I take repetitive work off people's hands
 
-**The problem:** Skilled people spend their days clicking and copying.<br>
-**What I do:** I automate the routine part, let it carry on after a crash, and pass people the few that need judgement.<br>
-**What changed:** Checking 500 product pages by hand is over 40 hours of clicking. Now the program does the clicking, and people read the results.
+Skilled people shouldn't spend their days clicking and copying. Checking 500 product pages by hand takes over 40 hours. Here a program does the clicking, and people read the results.
 
 <details>
 <summary><b>See the 4 projects:</b> Twinlane, Firstsight, Headcount, Inkgate</summary>
@@ -180,14 +161,12 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 ### 7. I get the details right
 
-**The problem:** Small errors give no warning. They turn up later, in someone's report.<br>
-**What I do:** I list what could go wrong quietly, test for it, and let the software say "I'm not sure".<br>
-**What changed:** A usual date reader got 39 dates wrong without a word. Mine got none wrong, and set 48 aside for a person.
+Small errors give no warning. A usual date reader got 39 dates wrong without a word. Mine got none wrong, and set 48 aside for a person.
 
 <details>
 <summary><b>See the 8 projects:</b> Docket, Kinship, Doubletake, Meridian, Polarity, Denominator, Parallax, Shoehorn</summary>
 
-- [**Docket**](https://github.com/sathesfaction07/docket): A shared case tracker to replace a spreadsheet. Everyone sees changes live, and nobody's note is silently overwritten.
+- [**Docket**](https://github.com/sathesfaction07/docket): A shared case tracker to replace a spreadsheet. In a test with eight people typing at once, the simple version said "saved" and lost 17 of 24 notes. This one keeps a note or tells you it didn't.
 - [**Kinship**](https://github.com/sathesfaction07/kinship): Finds records about the same company when its name is spelled differently. One method scored higher, but gave a different answer each time the rows were shuffled. I kept the one you can repeat.
 - [**Doubletake**](https://github.com/sathesfaction07/doubletake): Is 03/04/2026 in March or April? A usual date reader got 39 dates wrong without a word. This got none wrong, and set aside the 48 it couldn't be sure of.
 - [**Meridian**](https://github.com/sathesfaction07/meridian): Puts events from 16 regions in the right order, though their clocks can be 17 hours apart and some hours happen twice a year.
@@ -202,9 +181,7 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 ### 8. I keep things running, and notice when they aren't
 
-**The problem:** Launch day gets the attention. Things break afterwards, often in silence.<br>
-**What I do:** I test every change to my main projects automatically, and build software that slows down before it falls over.<br>
-**What changed:** When an overloaded service recovers, it gets one request to try, not the whole queue at once.
+Things break after launch day, often in silence. So I test every change to my main projects automatically, and build software that slows down before it falls over.
 
 <details>
 <summary><b>See the 5 projects:</b> Switchyard, Ballast, Plimsoll, Preflight, Vintage</summary>
@@ -221,13 +198,13 @@ Here is each step: the problem it deals with, what I do, and what changed in tes
 
 </details>
 
-## How I know it works
+## Does it work?
 
 What should be different afterwards is somebody's day: less dull work, fewer nasty surprises, and people still making the
 decisions that matter. None of that counts until it's proven, so I measure before and after.
 
 <p>
-  <a href="#how-i-know-it-works">
+  <a href="#does-it-work">
     <picture>
       <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-dark-narrow.svg">
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/results-light-narrow.svg">
@@ -255,7 +232,4 @@ And four where one mistake is too many:
 <sub>These are test results. The software is real, the companies are invented, and the data is public or made up. No real company
 has used these versions yet. Handoff's figure is from its second release; I later found and closed two holes that test had missed.</sub>
 
-## What's next
-
-I'd like to do this for a team with real customers. If something in your business looks solved and you're not sure it is,
-[I'd like to hear about it](https://www.linkedin.com/in/sanket-sathe/).
+**I'm looking for a team to do this with next.**
