@@ -21,9 +21,14 @@ That's a real recording, shortened. The shop is invented; the AI isn't.
 
 ## What comes after
 
-A good idea still has a long way to go before a business can depend on it. Someone has to find out what the team really
-needs, pick a design that fits, connect it to systems nobody dares to touch, and keep it working once the excitement
-is over. I do all of it, and I'm as happy taking dull work off people's hands as I am building an AI.
+**The problems I care about** look solved, and aren't. The demo worked, the report says "on time", the alarm is quiet. Between
+looking right and being right is where a business loses money, or its customers' trust.
+
+**How I go about them** starts with people, not technology: what they need, and what the old systems really do. I decide what
+"good" means before I test, try to break what I've built, and choose the simple answer when it wins.
+
+**What should be different afterwards** is somebody's day. Less dull work, fewer nasty surprises, people still making the
+decisions that matter, and a real answer when someone asks, "How do you know it works?"
 
 <p>
   <a href="#how-i-work">
@@ -85,11 +90,13 @@ The dangerous ones don't look like mistakes. These all came up in my own tests.
 
 ## How I work
 
-The same eight steps, with every project in the one it shows best. Open a step to see the proof.
+The same eight steps: the problem behind each one, what I do about it, and what changed in testing. Open a step for the projects.
 
 ### 1. I start with the customer's problem, not the technology
 
-What a team asks for and what it needs are often different. I learn its rules and how its old systems really behave, then build around both.
+**The problem:** What a team asks for and what it needs are often two different things.<br>
+**What I do:** I learn its rules, and how its old systems really behave, before I build around either.<br>
+**What changed:** A team asked for AI to read claim forms. What it needed was to stop losing them, and in testing none went missing.
 
 <details>
 <summary><b>See the 4 projects:</b> Handoff, Turnstile, Intake, Blueprint</summary>
@@ -105,7 +112,9 @@ What a team asks for and what it needs are often different. I learn its rules an
 
 ### 2. I ask whether it's the right thing to build, and when it's ready
 
-Several of my projects began with a written request, and testing showed that the request itself was wrong. Finding that out early is the cheapest fix there is.
+**The problem:** The right answer to the wrong question is still a waste of money.<br>
+**What I do:** I set what counts as success before the test, then accept the result, even when it says don't build it.<br>
+**What changed:** Promising much faster replies cut the longest wait only from 72 hours to 65. Better to learn that before making the promise.
 
 <details>
 <summary><b>See the 8 projects:</b> Holdout, Afterhours, Deadletter, Litmus, Mirage, AsOf, Plumbline, Errorbar</summary>
@@ -125,7 +134,9 @@ Several of my projects began with a written request, and testing showed that the
 
 ### 3. I compare the options before choosing one
 
-There's usually more than one way to build it, and the popular one isn't always right. I test them side by side and write down what each one costs.
+**The problem:** The popular design gets picked, and its price shows up later.<br>
+**What I do:** I try the options side by side on the same work, and write down what each one costs.<br>
+**What changed:** Out of 46 questions, the same AI went from 8 right to 45. The AI didn't change; the design around it did.
 
 <details>
 <summary><b>See the 5 projects:</b> Tally, Clearance, Certainty, Marginalia, Crossroads</summary>
@@ -142,7 +153,9 @@ There's usually more than one way to build it, and the popular one isn't always 
 
 ### 4. I build AI that acts on its own, and knows where to stop
 
-An AI that takes steps by itself needs a clear job, a limit on what it can spend, and someone checking its work. I build all three.
+**The problem:** AI that acts alone can be wrong quickly, and sound sure about it.<br>
+**What I do:** I give it a clear job, firm limits, and something that checks its work.<br>
+**What changed:** 11 of 22 old programs were updated with no one's help, by an AI that can't call a job done while a test is failing.
 
 <details>
 <summary><b>See the 5 projects:</b> Upshift, Echelon, Candor, Shelfwise, Smokesignal</summary>
@@ -159,7 +172,9 @@ An AI that takes steps by itself needs a clear job, a limit on what it can spend
 
 ### 5. I fit AI into the work people already do
 
-An AI model is only one part. It has to be fed the right data, cost a sensible amount, and hand its answer to a person in a form they can use.
+**The problem:** Good AI goes unused when it ignores how people already work.<br>
+**What I do:** I feed it the right data, keep the cost sensible, and have it show its reasons.<br>
+**What changed:** Someone reviewing a product listing sees why it was flagged, with the evidence, and still makes the decision.
 
 <details>
 <summary><b>See the 4 projects:</b> Vigil, Tells, Lookalike, Squint</summary>
@@ -175,7 +190,9 @@ An AI model is only one part. It has to be fed the right data, cost a sensible a
 
 ### 6. I take repetitive work off people's hands
 
-If someone does it five hundred times a day, a program should do it, pick up where it left off after a crash, and leave people the few that need judgement.
+**The problem:** Skilled people spend their days clicking and copying.<br>
+**What I do:** I automate the routine part, let it carry on after a crash, and pass people the few that need judgement.<br>
+**What changed:** Checking 500 product pages by hand is over 40 hours of clicking. Now the program does the clicking, and people read the results.
 
 <details>
 <summary><b>See the 4 projects:</b> Twinlane, Firstsight, Headcount, Inkgate</summary>
@@ -191,7 +208,9 @@ If someone does it five hundred times a day, a program should do it, pick up whe
 
 ### 7. I get the details right
 
-Names, dates, time zones, two people saving at once. Small things that go wrong without an error message, and end up in someone's report.
+**The problem:** Small errors give no warning. They turn up later, in someone's report.<br>
+**What I do:** I list what could go wrong quietly, test for it, and let the software say "I'm not sure".<br>
+**What changed:** A usual date reader got 39 dates wrong without a word. Mine got none wrong, and set 48 aside for a person.
 
 <details>
 <summary><b>See the 8 projects:</b> Docket, Kinship, Doubletake, Meridian, Polarity, Denominator, Parallax, Shoehorn</summary>
@@ -211,7 +230,9 @@ Names, dates, time zones, two people saving at once. Small things that go wrong 
 
 ### 8. I keep things running, and notice when they aren't
 
-My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The demo at the top of this page is live.
+**The problem:** Launch day gets the attention. Things break afterwards, often in silence.<br>
+**What I do:** I test every change to my main projects automatically, and build software that slows down before it falls over.<br>
+**What changed:** When an overloaded service recovers, it gets one request to try, not the whole queue at once.
 
 <details>
 <summary><b>See the 5 projects:</b> Switchyard, Ballast, Plimsoll, Preflight, Vintage</summary>
@@ -221,6 +242,8 @@ My eight main projects are tested automatically on every change. Three have thei
 - [**Plimsoll**](https://github.com/sathesfaction07/plimsoll): Warns when a number has really changed. The plan was to replace a simple limit with clever statistics. In testing, the simple limit won by five to one, so that's what it recommends.
 - [**Preflight**](https://github.com/sathesfaction07/preflight): Says how sure you can be that a program will start, before you start it. It also finds the broken ones that an ordinary list quietly leaves out.
 - [**Vintage**](https://github.com/sathesfaction07/vintage): Shows how old the information on your screen could be. In its test, old copies made a product seem to change status twice when it hadn't. This raised no such false alarms.
+
+**Where things stand:** My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The demo at the top of this page is live.
 
 **Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS
 
