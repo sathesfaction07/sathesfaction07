@@ -164,12 +164,12 @@ def results(t, narrow):
 PATH = [  # icon drawn on a 24 by 24 grid, two-line label, projects
     ("M4 5h16v11H10l-4 4v-4H4z", "Understand", "the problem", 3),
     ("M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.4M12 18.4v.1", "Question", "the brief", 8),
-    ("M12 21v-6c0-5-7-3-7-9M12 15c0-5 7-3 7-9M2.5 8.5 5 5.5l2.500 3M16.5 8.5l2.500-3 2.500 3", "Compare", "the options", 5),
+    ("M12 21v-6c0-5-7-3-7-9M12 15c0-5 7-3 7-9M2.5 8.5 5 5.5l2.500 3M16.5 8.5l2.500-3 2.500 3", "Compare", "the options", 4),
     ("M5 9h14v10H5zM12 9V5M9.500 13.500v1M14.500 13.500v1M2.500 13v3M21.500 13v3", "Build AI", "that acts", 5),
-    ("M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4", "Fit it into", "real work", 5),
-    ("M4.500 10a8 8 0 0 1 14.500-2M19.500 3.500V8.500h-5M19.500 14a8 8 0 0 1-14.500 2M4.500 20.500V15.500h5", "Automate", "the dull part", 4),
+    ("M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4", "Fit it into", "real work", 4),
+    ("M4.500 10a8 8 0 0 1 14.500-2M19.500 3.500V8.500h-5M19.500 14a8 8 0 0 1-14.500 2M4.500 20.500V15.500h5", "Automate", "the dull part", 2),
     ("M5 5h14v14H5zM8.500 12l2.500 2.500 4.500-5", "Get the", "details right", 8),
-    ("M3 12h4l3-7 4 14 3-7h4", "Keep it", "running", 5),
+    ("M3 12h4l3-7 4 14 3-7h4", "Keep it", "running", 4),
 ]
 
 

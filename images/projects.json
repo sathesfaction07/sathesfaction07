@@ -85,11 +85,6 @@
     "name": "Marginalia",
     "link": "https://github.com/sathesfaction07/marginalia",
     "about": "Answers staff questions about procedures while they work, instead of a wait of up to a day for an expert. It starts with free keyword search and moves up to smarter search when that's worth paying for."
-   },
-   {
-    "name": "Crossroads",
-    "link": "https://github.com/sathesfaction07/crossroads",
-    "about": "Five decisions engineering teams often get wrong, written as short guides. Every claim is marked as tested, seen in real use, or only reasoned."
    }
   ],
   "after": "**Worked with:** Search over company documents · PostgreSQL with pgvector · BigQuery · ChromaDB · Amazon Textract · Google Document AI"
@@ -145,11 +140,6 @@
     "name": "Lookalike",
     "link": "https://github.com/sathesfaction07/lookalike",
     "about": "Finds the same product photo on different listings, even cropped. Reviewers move a slider to make the match stricter or looser and see the groups change at once. Designed for half a million photos."
-   },
-   {
-    "name": "Squint",
-    "link": "https://github.com/sathesfaction07/squint",
-    "about": "Reads badly distorted text in images, for looking up licences in a public register. It offers its best few readings instead of one confident guess, and can run without sending anything outside."
    }
   ],
   "after": "**Worked with:** MCP · Apigee · Claude · Gemini · Amazon Titan, Rekognition and Comprehend · FAISS · Redis · Flask · Docker"
@@ -160,16 +150,6 @@
     "name": "Headcount",
     "link": "https://github.com/sathesfaction07/headcount",
     "about": "Collects item codes from emails, web pages and files. It found 84 of 90, rejected 26 lookalikes, and worked out that the missing six were on a page that never arrived."
-   },
-   {
-    "name": "Twinlane",
-    "link": "https://github.com/sathesfaction07/twinlane",
-    "about": "Checking 500 product pages by hand is more than 40 hours of clicking. This checks five at a time, sends simple ones down a faster route, and gives reviewers a colour-coded spreadsheet."
-   },
-   {
-    "name": "Firstsight",
-    "link": "https://github.com/sathesfaction07/firstsight",
-    "about": "Collects search results for many products and regions at once, a job estimated to drop from two hours to about 20 minutes. It remembers when each product first appeared. Tested on sample pages, not a live site."
    },
    {
     "name": "Inkgate",
@@ -240,11 +220,6 @@
     "name": "Plimsoll",
     "link": "https://github.com/sathesfaction07/plimsoll",
     "about": "Warns when a number has really changed. The plan was to replace a simple limit with clever statistics. In testing, the simple limit won by five to one, so that's what it recommends."
-   },
-   {
-    "name": "Preflight",
-    "link": "https://github.com/sathesfaction07/preflight",
-    "about": "Says how sure you can be that a program will start, before you start it. It also finds the broken ones that an ordinary list quietly leaves out."
    },
    {
     "name": "Vintage",
