@@ -162,7 +162,7 @@ def results(t, narrow):
 
 
 PATH = [  # icon drawn on a 24 by 24 grid, two-line label, projects
-    ("M4 5h16v11H10l-4 4v-4H4z", "Understand", "the problem", 3),
+    ("M4 5h16v11H10l-4 4v-4H4z", "Understand", "the problem", 4),
     ("M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.4M12 18.4v.1", "Question", "the brief", 5),
     ("M12 21v-6c0-5-7-3-7-9M12 15c0-5 7-3 7-9M2.5 8.5 5 5.5l2.500 3M16.5 8.5l2.500-3 2.500 3", "Compare", "the options", 4),
     ("M5 9h14v10H5zM12 9V5M9.500 13.500v1M14.500 13.500v1M2.500 13v3M21.500 13v3", "Build AI", "that acts", 3),

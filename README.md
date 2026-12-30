@@ -15,7 +15,7 @@ are fewer gaps to hide in.
       <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-narrow.svg">
       <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-narrow.svg">
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-dark-wide.svg">
-      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-wide.svg" width="860" alt="Eight steps: understand the problem, 3 projects. Question the brief, 5. Compare the options, 4. Build AI that acts, 3. Fit it into real work, 4. Automate the dull part, 4. Get the details right, 6. Keep it running, 2.">
+      <img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/path-light-wide.svg" width="860" alt="Eight steps: understand the problem, 4 projects. Question the brief, 5. Compare the options, 4. Build AI that acts, 3. Fit it into real work, 4. Automate the dull part, 4. Get the details right, 6. Keep it running, 2.">
     </picture>
   </a>
 </p>
@@ -55,10 +55,10 @@ invented; the AI isn't. **[Think you could talk it round? Try it yourself](https
 
 ## The way I work
 
-These are the same eight steps, shown through 31 projects. Each project sits where its hardest part was, and the figure on
+These are the same eight steps, shown through 32 projects. Each project sits where its hardest part was, and the figure on
 each card was measured in a test. Click a card to open its projects.
 
-### AI projects (14)
+### AI projects (15)
 
 Finding out what's needed, building AI that acts, choosing the design, and fitting it into a real business.
 
@@ -68,6 +68,7 @@ Finding out what's needed, building AI that acts, choosing the design, and fitti
 <a href="https://github.com/sathesfaction07/handoff"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/handoff-dark.svg"><img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/handoff-light.svg" width="408" alt="Handoff: A shop&#x27;s assistant paid refunds it shouldn&#x27;t, and the shop&#x27;s order system couldn&#x27;t be changed. I put a checkpoint between the two, so a refund that breaks the rules can&#x27;t happen, whatever the AI decides."></picture></a>
 <a href="https://github.com/sathesfaction07/intake"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/intake-dark.svg"><img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/intake-light.svg" width="408" alt="Intake: An insurance team asked for AI to read claim forms. What it needed was to stop losing them. So every form is tracked from arrival to decision, and unclear ones go to staff with the details filled in."></picture></a>
 <a href="https://github.com/sathesfaction07/blueprint"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/blueprint-dark.svg"><img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/blueprint-light.svg" width="408" alt="Blueprint: Each new assistant was being built from nothing. Now one file describes what it may do and for whom, and the kit produces the assistant, its safety checks and a handover guide."></picture></a>
+<a href="https://github.com/sathesfaction07/countersign"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/countersign-dark.svg"><img src="https://raw.githubusercontent.com/sathesfaction07/sathesfaction07/main/images/projects/countersign-light.svg" width="408" alt="Countersign: A clinic asked for AI that writes its letters to an insurer. What it needed was to spot missing proof before sending. In the test it caught 62 of 64 gaps. A simpler AI given the same rules caught 56, too close to call it better."></picture></a>
 </p>
 
 **Worked with:** Google ADK · Gemini · Cloud Run · Pub/Sub

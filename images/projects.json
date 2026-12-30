@@ -15,6 +15,11 @@
     "name": "Blueprint",
     "link": "https://github.com/sathesfaction07/blueprint",
     "about": "Each new assistant was being built from nothing. Now one file describes what it may do and for whom, and the kit produces the assistant, its safety checks and a handover guide."
+   },
+   {
+    "name": "Countersign",
+    "link": "https://github.com/sathesfaction07/countersign",
+    "about": "A clinic asked for AI that writes its letters to an insurer. What it needed was to spot missing proof before sending. In the test it caught 62 of 64 gaps. A simpler AI given the same rules caught 56, too close to call it better."
    }
   ],
   "after": "**Worked with:** Google ADK · Gemini · Cloud Run · Pub/Sub"
