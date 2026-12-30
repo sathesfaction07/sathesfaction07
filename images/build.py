@@ -225,7 +225,7 @@ CARDS = [  # title, what I do about it, the measured result, what it means; icon
      "17 → 0", "Notes lost without warning, out of 24, when eight people typed at once."),
     ("I keep things running, and notice when they aren't",
      "Things break after launch day, often in silence. An alarm nobody trusts is no better.",
-     "69 → 13", "False alarms, while catching five times as much of the real trouble."),
+     "69 → 13", "False alarms, while catching four times as much of the real trouble."),
 ]
 
 PROVED_BY = ["Intake", "Holdout", "Tally", "Upshift", "Turnstile", "Headcount", "Docket", "Plimsoll"]

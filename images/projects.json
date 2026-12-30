@@ -219,7 +219,7 @@
    {
     "name": "Plimsoll",
     "link": "https://github.com/sathesfaction07/plimsoll",
-    "about": "Warns when a number has really changed. The plan was to replace a simple limit with clever statistics. In testing, the simple limit won by five to one, so that's what it recommends."
+    "about": "Warns when a number has really changed. The plan was to replace a simple limit with clever statistics. In testing on invented data, the simple limit caught four times as much, with a fifth of the false alarms."
    },
    {
     "name": "Vintage",
