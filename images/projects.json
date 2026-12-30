@@ -54,7 +54,7 @@
    {
     "name": "Plumbline",
     "link": "https://github.com/sathesfaction07/plumbline",
-    "about": "How much can you let an AI decide alone? One that claimed 95% confidence was right 83% of the time. This looks for the point where its answers are safe to accept unchecked. In that test there wasn't one, and it said so."
+    "about": "How much can you let an AI decide alone? In a demo, a stand-in for the AI claimed 95% confidence and was right 83% of the time. This looks for the point where answers are safe to accept unchecked. There wasn't one, and it said so."
    },
    {
     "name": "Errorbar",
