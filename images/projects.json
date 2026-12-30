@@ -24,12 +24,7 @@
    {
     "name": "Holdout",
     "link": "https://github.com/sathesfaction07/holdout",
-    "about": "Should the new version replace the old one? The rules were set before the test. Of three new versions, one was good enough: 94% right, up from 74%. The other two were turned down. One had scored 91%, until every reply was read and the true score was 69%."
-   },
-   {
-    "name": "Afterhours",
-    "link": "https://github.com/sathesfaction07/afterhours",
-    "about": "Promise a reply in one working hour instead of eight, and the longest wait drops only from 72 hours to 65. The weekend is the problem, not the promise."
+    "about": "The new version of an AI scored 82%, the old one 80%. Better, or lucky? The rules are set before the test. Of three new versions of a real assistant, one was good enough: 94% right, up from 74%. One had scored 91%, until every reply was read and the true score was 69%."
    },
    {
     "name": "Deadletter",
@@ -47,19 +42,9 @@
     "about": "Before asking an AI to follow a policy, check the policy. A sample one had 15 problems, including two rules that give opposite answers for the same product."
    },
    {
-    "name": "AsOf",
-    "link": "https://github.com/sathesfaction07/asof",
-    "about": "Was this product allowed under the rules on that date? Rules change, so it keeps a record that can be replayed. In 3,288 checks, it never passed a product that nobody had checked."
-   },
-   {
     "name": "Plumbline",
     "link": "https://github.com/sathesfaction07/plumbline",
-    "about": "How much can you let an AI decide alone? In a demo, a stand-in for the AI claimed 95% confidence and was right 83% of the time. This looks for the point where answers are safe to accept unchecked. There wasn't one, and it said so."
-   },
-   {
-    "name": "Errorbar",
-    "link": "https://github.com/sathesfaction07/errorbar",
-    "about": "Is the new AI version better, or just lucky? It refuses to show a score without its margin of error. Still being built."
+    "about": "How much of this work can we safely hand to AI? It answers with a share and the most mistakes to expect. In a test on made-up work it broke that promise 2 to 4 times in 100, and its limit is 5. When nothing can be handed over, it says so."
    }
   ],
   "after": "**Worked with:** Success measures set in advance · fair testing · go or no-go decisions · plain-language reporting"
@@ -79,12 +64,12 @@
    {
     "name": "Certainty",
     "link": "https://github.com/sathesfaction07/certainty",
-    "about": "Reads safety certificates, from clean files to phone photos, and lists what is missing. Three reading services can be swapped without changing anything else, so cost and quality are a choice."
+    "about": "Does this product pass under the safety rules of the day it was made? A toy certificate can be right on 19 April 2024 and wrong a day later, with nothing on it to say so. It reads the certificate and names what to ask the lab for."
    },
    {
-    "name": "Marginalia",
-    "link": "https://github.com/sathesfaction07/marginalia",
-    "about": "Answers staff questions about procedures while they work, instead of a wait of up to a day for an expert. It starts with free keyword search and moves up to smarter search when that's worth paying for."
+    "name": "Shoehorn",
+    "link": "https://github.com/sathesfaction07/shoehorn",
+    "about": "What your AI never gets to see. Files become plain text before an AI searches them, and tables fall apart on the way. It lists every table value and footnote that lost its meaning, and writes text that keeps it."
    }
   ],
   "after": "**Worked with:** Search over company documents · PostgreSQL with pgvector · BigQuery · ChromaDB · Amazon Textract · Google Document AI"
@@ -104,17 +89,7 @@
    {
     "name": "Candor",
     "link": "https://github.com/sathesfaction07/candor",
-    "about": "An assistant that would rather say \"I don't know\" than guess. It writes a precise question for an expert, saves the answer, and can use it when the question comes up again."
-   },
-   {
-    "name": "Shelfwise",
-    "link": "https://github.com/sathesfaction07/shelfwise",
-    "about": "Four agents find products, read the reviews, compare prices and recommend one. Two of the four never use AI, because sums don't need it. A search can cost as little as half a cent."
-   },
-   {
-    "name": "Smokesignal",
-    "link": "https://github.com/sathesfaction07/smokesignal",
-    "about": "Reads customer reviews for signs of danger, such as a battery catching fire, and emails an alert for the serious ones. Costs under half a cent a product, and stops at a daily spending limit."
+    "about": "Staff ask about company rules in the browser where they work, and get the rule itself, word for word. If no rule answers, it says so and writes a precise question for an expert. The reply is there for the next person who asks."
    }
   ],
   "after": "**Worked with:** Google ADK · LangGraph · Claude and Amazon Nova on AWS Bedrock"
@@ -134,7 +109,7 @@
    {
     "name": "Tells",
     "link": "https://github.com/sathesfaction07/tells",
-    "about": "Catches sellers who get a product approved and then swap the photos. It pulls the history together from separate systems, and can ask the AI for a second view only when the evidence is mixed."
+    "about": "What changed after someone approved it? Bank details swapped just before an invoice is paid, 30 days instead of 60 in a contract, new photos on an approved product. It puts the steps in order and shows what was used without approval."
    },
    {
     "name": "Lookalike",
@@ -147,9 +122,19 @@
  {
   "projects": [
    {
-    "name": "Headcount",
-    "link": "https://github.com/sathesfaction07/headcount",
-    "about": "Collects item codes from emails, web pages and files. It found 84 of 90, rejected 26 lookalikes, and worked out that the missing six were on a page that never arrived."
+    "name": "Switchyard",
+    "link": "https://github.com/sathesfaction07/switchyard",
+    "about": "Downloads a very large amount of data without crashing your computer or the other company's service. If it is stopped halfway, it carries on where it was. When the service struggles, it waits, and then sends one test request."
+   },
+   {
+    "name": "Denominator",
+    "link": "https://github.com/sathesfaction07/denominator",
+    "about": "You collected data from many places. Did you get all of it? Lists come back incomplete with no error. For each source it says that something is missing, that it matches, or that nobody can tell."
+   },
+   {
+    "name": "Shelfwise",
+    "link": "https://github.com/sathesfaction07/shelfwise",
+    "about": "Which supplier should we buy from, and can we defend the choice? It adds late and faulty deliveries to the price, in money. Then it says how sure the choice is, what speaks against it, and what would change it."
    },
    {
     "name": "Inkgate",
@@ -164,7 +149,7 @@
    {
     "name": "Docket",
     "link": "https://github.com/sathesfaction07/docket",
-    "about": "A shared case tracker to replace a spreadsheet. In a test with eight people typing at once, the simple version said \"saved\" and lost 17 of 24 notes. This one keeps a note or tells you it didn't."
+    "about": "Which case is really late, when the offices sit in different countries? A shared tracker that knows each office's hours and holidays. When eight people typed at once, the simple version lost 17 of 24 notes. This one keeps a note or tells you it didn't."
    },
    {
     "name": "Kinship",
@@ -184,22 +169,12 @@
    {
     "name": "Polarity",
     "link": "https://github.com/sathesfaction07/polarity",
-    "about": "Shows what each word in a complicated filter rule really does, and what an edit changed. Checked against 800 random rules, it was never wrong, and sometimes more cautious than it had to be."
-   },
-   {
-    "name": "Denominator",
-    "link": "https://github.com/sathesfaction07/denominator",
-    "about": "Combines data from several sources. When one doesn't answer, it says \"at least 13\" instead of \"13\"."
+    "about": "What will this rule change do before it goes live? It tries a new filter rule on your own items first, and shows what would newly be blocked or let through, and which words decide it."
    },
    {
     "name": "Parallax",
     "link": "https://github.com/sathesfaction07/parallax",
-    "about": "Two systems disagree about the same item. Of 14 differences, the records alone could explain only 2. It says so, instead of calling them all conflicts."
-   },
-   {
-    "name": "Shoehorn",
-    "link": "https://github.com/sathesfaction07/shoehorn",
-    "about": "Shows what is lost when a document is converted to another format. In 13 of 23 test documents, the layout lost meaning and a simple check saw nothing wrong."
+    "about": "Two systems disagree. Is it a real conflict, or was one reading just old? In a simulation, comparing the two alone blamed 222 of 504 healthy shops. With the age of each reading counted, it blamed none. When it can't tell, it says so."
    }
   ],
   "after": "**Worked with:** Python · FastAPI · React · SQL · DynamoDB · Firestore · automated testing"
@@ -207,24 +182,14 @@
  {
   "projects": [
    {
-    "name": "Switchyard",
-    "link": "https://github.com/sathesfaction07/switchyard",
-    "about": "Runs many jobs at once without knocking over the service they depend on. When that service struggles, it holds back, then sends one test request before letting the rest through."
-   },
-   {
-    "name": "Ballast",
-    "link": "https://github.com/sathesfaction07/ballast",
-    "about": "A large download that slows itself down when memory runs low, and stops cleanly before the disk fills. It saves its place, so a stopped job carries on where it left off."
-   },
-   {
     "name": "Plimsoll",
     "link": "https://github.com/sathesfaction07/plimsoll",
     "about": "Warns when a number has really changed. The plan was to replace a simple limit with clever statistics. In testing on invented data, the simple limit caught four times as much, with a fifth of the false alarms."
    },
    {
-    "name": "Vintage",
-    "link": "https://github.com/sathesfaction07/vintage",
-    "about": "Shows how old the information on your screen could be. In its test, old copies made a product seem to change status twice when it hadn't. This raised no such false alarms."
+    "name": "Smokesignal",
+    "link": "https://github.com/sathesfaction07/smokesignal",
+    "about": "The early warning that starts a recall. Before a recall, customers have often said it already, in a review. Two reports of the same harm open a case with their words and the lot. A person decides, and the notice goes on to the next system."
    }
   ],
   "after": "**Where things stand:** My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The shop demo linked on this page is live.\n\n**Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS"
