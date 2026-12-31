@@ -87,9 +87,14 @@
     "about": "An AI agent updates old programs by itself. It can't touch the tests, and it can't say \"done\" while one fails. With it, 11 of 22 real programs were updated with no one's help. The standard tool alone managed 1."
    },
    {
+    "name": "Cutover",
+    "link": "https://github.com/sathesfaction07/cutover",
+    "about": "A server is about to change its encryption settings. Which programs will stop connecting? An AI agent reads each program's code, and fixed rules decide. Of 20 real programs it wasn't built on, it got 19 right. A plain script got 7."
+   },
+   {
     "name": "Echelon",
     "link": "https://github.com/sathesfaction07/echelon",
-    "about": "A team of AI agents that works like a company: managers split up the job and review what comes back, point by point, with evidence. Six pieces of software it built are there to read."
+    "about": "A team of AI agents that works like a company: managers split up the job and review what comes back, point by point, with evidence. Five pieces of software it built are there to read."
    },
    {
     "name": "Candor",
@@ -97,7 +102,7 @@
     "about": "Staff ask about company rules in the browser where they work, and get the rule itself, word for word. If no rule answers, it says so and writes a precise question for an expert. The reply is there for the next person who asks."
    }
   ],
-  "after": "**Worked with:** Google ADK · LangGraph · Claude and Amazon Nova on AWS Bedrock"
+  "after": "**Worked with:** Google ADK · Gemini · LangGraph · Claude and Amazon Nova on AWS Bedrock"
  },
  {
   "projects": [
@@ -119,7 +124,7 @@
    {
     "name": "Lookalike",
     "link": "https://github.com/sathesfaction07/lookalike",
-    "about": "Finds the same product photo on different listings, even cropped. Reviewers move a slider to make the match stricter or looser and see the groups change at once. Designed for half a million photos."
+    "about": "Finds the same product photo on different listings, even cropped. Reviewers move a slider to make the match stricter or looser and see the groups change at once. Once photos are read in, comparing 40,000 of them took 12 seconds on a laptop."
    }
   ],
   "after": "**Worked with:** MCP · Apigee · Claude · Gemini · Amazon Titan, Rekognition and Comprehend · FAISS · Redis · Flask · Docker"
@@ -164,7 +169,7 @@
    {
     "name": "Doubletake",
     "link": "https://github.com/sathesfaction07/doubletake",
-    "about": "Is 03/04/2026 in March or April? A usual date reader got 39 dates wrong without a word. This got none wrong, and set aside the 48 it couldn't be sure of."
+    "about": "Is 03/04/2026 in March or April? On test data, a reader that assumes the month comes first got 35 dates wrong without a word. This got none wrong, and set aside the 32 it couldn't be sure of."
    },
    {
     "name": "Meridian",
@@ -197,6 +202,6 @@
     "about": "The early warning that starts a recall. Before a recall, customers have often said it already, in a review. Two reports of the same harm open a case with their words and the lot. A person decides, and the notice goes on to the next system."
    }
   ],
-  "after": "**Where things stand:** My eight main projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The shop demo linked on this page is live.\n\n**Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS"
+  "after": "**Where things stand:** All 33 projects are tested automatically on every change. Three have their cloud setup written as code, ready but not switched on. Two are tested on a real, temporary Kubernetes cluster. The shop demo linked on this page is live.\n\n**Worked with:** GitHub Actions · Docker · Kubernetes · Terraform · Google Cloud and AWS"
  }
 ]
